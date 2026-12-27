@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="KIMIC">
+  <rect width="64" height="64" fill="#0F1D32"/>
+  <rect x="6.5" y="6.5" width="51" height="51" fill="none" stroke="#C6A15B" stroke-width="1.5"/>
+  <path d="M17 16h6v15.5L35.5 16h7.2L29.2 32.4 43.5 48h-7.4L23 33.1V48h-6z" fill="#F6F4EF"/>
+  <rect x="44" y="41" width="9" height="9" fill="#D96B4F"/>
+</svg>
