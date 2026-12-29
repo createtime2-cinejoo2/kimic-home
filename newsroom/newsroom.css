@@ -1261,6 +1261,7 @@ button {
   font-size: 13px;
   line-height: 1.7;
   color: var(--ink-soft);
+  word-break: keep-all;
 }
 
 .footer-nav ul {

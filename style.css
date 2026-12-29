@@ -1904,6 +1904,7 @@ button {
 .footer-brand p {
   font-size: 0.84rem;
   line-height: 1.8;
+  word-break: keep-all;
 }
 
 .footer-nav ul {
