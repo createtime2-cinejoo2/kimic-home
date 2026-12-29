@@ -1316,6 +1316,46 @@ button {
   font-size: 0.86rem;
 }
 
+.feature-ctas {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 14px;
+}
+
+.feature-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 46px;
+  padding: 0 4px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: var(--line-strong);
+  text-underline-offset: 5px;
+  white-space: nowrap;
+  transition: color 0.25s var(--ease), text-decoration-color 0.25s var(--ease);
+}
+
+.feature-link:hover,
+.feature-link:focus-visible {
+  color: var(--purple-deep);
+  text-decoration-color: var(--purple);
+}
+
+.feature-link .btn-arrow {
+  display: inline-block;
+  transition: transform 0.25s var(--ease);
+}
+
+.feature-link:hover .btn-arrow,
+.feature-link:focus-visible .btn-arrow {
+  transform: translateX(4px);
+}
+
 .mag-slots {
   margin-top: clamp(28px, 3vw, 40px);
   border-top: 1px solid var(--line-strong);

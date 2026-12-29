@@ -1910,6 +1910,82 @@ button {
 }
 
 /* --------------------------------------------------------------------------
+   NEWSROOM BAND — 뉴스룸·뉴스레터 구독 안내
+   -------------------------------------------------------------------------- */
+
+.nl-slot--live {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 18px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  border: 1px solid rgba(250, 247, 242, 0.36);
+  font-size: 0.84rem;
+  color: rgba(250, 247, 242, 0.86);
+  text-decoration: none;
+  transition: border-color 0.25s var(--ease), background-color 0.25s var(--ease);
+}
+
+.nl-slot--live:hover,
+.nl-slot--live:focus-visible {
+  border-color: var(--orange-soft);
+  background: rgba(250, 247, 242, 0.06);
+}
+
+.nl-slot-go {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 700;
+  color: var(--orange-soft);
+  white-space: nowrap;
+}
+
+.nr-band {
+  border-top: 1px solid var(--line);
+  background: var(--paper-2);
+}
+
+.nr-band-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px 28px;
+  padding: clamp(24px, 3vw, 36px) 0;
+}
+
+.nr-band-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  min-width: 0;
+}
+
+.nr-band-label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: var(--purple-deep);
+}
+
+.nr-band-title {
+  font-size: clamp(1rem, 0.92rem + 0.5vw, 1.22rem);
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.nr-band-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* --------------------------------------------------------------------------
    Responsive
    -------------------------------------------------------------------------- */
 
@@ -2239,6 +2315,14 @@ button {
 
   .data-table {
     min-width: 500px;
+  }
+
+  .nr-band-actions {
+    width: 100%;
+  }
+
+  .nr-band-actions .btn {
+    flex: 1 1 100%;
   }
 }
 
