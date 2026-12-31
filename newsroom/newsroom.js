@@ -1,4 +1,4 @@
-/* KiMiC NEWSROOM — 트랙 필터 · 뉴스레터 구독(밴드 + 모달) · 헤더 그림자
+/* KiMiC ISSUE TODAY — 트랙 필터 · 뉴스레터 구독(밴드 + 모달) · 헤더 그림자
    트랙을 추가하는 법:
      1) 카드에 data-track="새트랙" (data-status="live" 또는 "soon")을 붙입니다.
      2) 필터 바에 <button class="filter-tab" data-filter="새트랙"> 버튼을 하나 더 둡니다.
