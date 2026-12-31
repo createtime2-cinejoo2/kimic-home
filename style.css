@@ -943,49 +943,6 @@ button {
   color: rgba(250, 247, 242, 0.78);
 }
 
-.principles {
-  margin-top: clamp(36px, 4vw, 54px);
-  padding-top: 22px;
-  border-top: 1px solid var(--line-light);
-}
-
-.principles-label {
-  margin-bottom: 18px;
-  font-size: 0.66rem;
-  font-weight: 700;
-  letter-spacing: 0.22em;
-  color: var(--orange-soft);
-}
-
-.principles-list {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 18px 26px;
-}
-
-.principles-list li {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 10px;
-  align-items: baseline;
-}
-
-.p-idx {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  color: var(--orange-soft);
-  font-variant-numeric: tabular-nums;
-}
-
-.principles-list p {
-  font-family: var(--sans);
-  font-weight: 500;
-  font-size: 0.97rem;
-  line-height: 1.65;
-  letter-spacing: -0.005em;
-  color: rgba(250, 247, 242, 0.94);
-}
 
 /* --------------------------------------------------------------------------
    02 Research — four equal axes
@@ -2546,11 +2503,6 @@ html.mail-open body {
   .about-cols {
     grid-template-columns: minmax(0, 1fr);
     gap: 16px;
-  }
-
-  .principles-list {
-    grid-template-columns: minmax(0, 1fr);
-    gap: 12px;
   }
 
   .axes-grid {
