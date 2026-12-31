@@ -343,13 +343,22 @@
   align-items: start;
 }
 .colsec-profile { min-width: 0; }
+/* 저자 머리: 왼쪽 이름·직함 / 오른쪽 원형 사진(축소) — 약력 칩·소개는 그 아래 전체 폭 */
+.colsec-author-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+}
+.colsec-author-id { flex: 1 1 auto; min-width: 0; }
 .colsec-photo {
-  width: 104px; height: 104px;
-  margin: 0 0 16px;
+  flex: 0 0 72px;
+  width: 72px; height: 72px;
+  margin: 0;
   border-radius: 50%;
   overflow: hidden;
   border: 2px solid rgba(240, 215, 155, 0.6);
-  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.38);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.34);
   background: #efe9dd;
 }
 .colsec-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -393,11 +402,9 @@
 @media (max-width: 960px) {
   .colsec-headrow { grid-template-columns: 1fr; gap: 14px; align-items: start; }
   .colsec-grid { grid-template-columns: 1fr; gap: 26px; }
-  .colsec-photo { float: left; width: 84px; height: 84px; margin: 2px 16px 6px 0; }
-  .colsec-name { padding-top: 2px; }
-  .colsec-career { margin-top: 8px; }
-  .colsec-intro { clear: both; }
-  .colsec-credit { clear: both; }
+  .colsec-author-head { gap: 12px; }
+  .colsec-photo { flex-basis: 60px; width: 60px; height: 60px; }
+  .colsec-career { margin-top: 10px; }
 }
 @media (max-width: 560px) {
   .colsec-title br { display: none; }
@@ -429,12 +436,16 @@
 
     <div class="colsec-grid">
       <aside class="colsec-profile" aria-label="최형일 숭실대학교 명예교수 소개">
-        <figure class="colsec-photo">
-          <img src="/magazine/column/choi_profile_square.jpg" width="104" height="104"
-               alt="최형일 숭실대학교 명예교수 프로필 사진" loading="lazy" decoding="async">
-        </figure>
-        <p class="colsec-name">최형일 <span>숭실대학교 명예교수</span></p>
-        <p class="colsec-affil">한국미디어정보문화연구소 고문</p>
+        <div class="colsec-author-head">
+          <div class="colsec-author-id">
+            <p class="colsec-name">최형일 <span>숭실대학교 명예교수</span></p>
+            <p class="colsec-affil">한국미디어정보문화연구소 고문</p>
+          </div>
+          <figure class="colsec-photo">
+            <img src="/magazine/column/choi_profile_square.jpg" width="72" height="72"
+                 alt="최형일 숭실대학교 명예교수 프로필 사진" loading="lazy" decoding="async">
+          </figure>
+        </div>
         <ul class="colsec-career" aria-label="주요 약력">
           <li>(전) 숭실대 IT대학 학장</li>
           <li>(전) 숭실대 정보과학대학원 원장</li>
