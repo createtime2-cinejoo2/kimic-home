@@ -16,7 +16,7 @@
   var TRACK_LABEL = {
     ai: 'AI × 퍼포먼스',
     pr: '홍보·마케팅',
-    culture: '문화정책·지원금',
+    culture: '문화정책트렌드',
     briefing: '월·수·금 이메일 브리핑'
   };
 
