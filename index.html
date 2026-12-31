@@ -53,13 +53,12 @@
 
       <nav class="primary-nav" id="primaryNav" aria-label="주요 섹션">
         <ul>
-          <li><a href="#about"><span class="nav-num">01</span>연구소</a></li>
-          <li><a href="#research"><span class="nav-num">02</span>연구 영역</a></li>
-          <li><a href="#magazine"><span class="nav-num">03</span>매거진</a></li>
-          <li><a href="#column"><span class="nav-num">04</span>칼럼</a></li>
-          <li><a href="#books"><span class="nav-num">05</span>출간</a></li>
-          <li><a href="#channels"><span class="nav-num">06</span>채널</a></li>
-          <li><a href="#contact"><span class="nav-num">07</span>문의</a></li>
+          <li><a href="#magazine"><span class="nav-num">01</span>매거진</a></li>
+          <li><a href="#column"><span class="nav-num">02</span>칼럼</a></li>
+          <li><a href="#books"><span class="nav-num">03</span>출간</a></li>
+          <li><a href="#channels"><span class="nav-num">04</span>채널</a></li>
+          <li><a href="#contact"><span class="nav-num">05</span>문의</a></li>
+          <li><a class="nav-about" href="/about/">연구소 소개</a></li>
         </ul>
       </nav>
     </div>
@@ -84,8 +83,8 @@
           </h1>
           <p class="hero-lead">한국미디어정보문화연구소(KiMiC)는 AI, 문화, 미디어, 홍보 등 소통커뮤니케이션 전반에 대한 연구를 통해 조직과 사회가 실제로 체감하는 소통의 성과를 설계합니다.</p>
           <div class="hero-actions">
-            <a class="btn btn-primary" href="#research">연구 영역 보기 <span class="btn-arrow" aria-hidden="true">→</span></a>
-            <a class="btn btn-ghost" href="mailto:cinejoo2@kimic.kr?subject=%5BKiMiC%5D%20%EB%AC%B8%EC%9D%98" data-mail>메일로 문의 <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-primary" href="#magazine">창간호 바로 읽기 <span class="btn-arrow" aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="/newsroom/">무료 브리핑 구독 <span class="btn-arrow" aria-hidden="true">→</span></a>
           </div>
         </div>
 
@@ -97,30 +96,32 @@
               <img src="assets/hero-issue01.webp" width="895" height="1120" alt="깊은 남색 책상 위에 놓인 오프화이트 메모지와 연필, 작은 램프 불빛" fetchpriority="high" decoding="async">
             </picture>
           </div>
-          <a class="hero-ticket" href="/magazine/issue01/">
-            <span class="ticket-kicker">MAGAZINE · ISSUE 01 — 창간호 발행</span>
-            <span class="ticket-title">AI × 퍼포먼스 · PR &amp; 마케팅 · 문화정책트렌드, 창간호 세 편 발행</span>
+          <a class="hero-issue" href="/magazine/issue01/">
+            <span class="hi-badge">ISSUE 01 · 창간호 이슈 탐구</span>
+            <span class="hi-title">이렇게 써야 AI가 반응한다?</span>
+            <span class="hi-sub">2027 최신 AI 검색 알고리즘 전격 분석</span>
+            <span class="hi-more">창간호 세 편 + 최형일 AI칼럼 바로 보기 <span class="btn-arrow" aria-hidden="true">→</span></span>
           </a>
         </figure>
       </div>
 
       <nav class="wrap hero-axes" aria-label="네 가지 연구 축 바로가기">
-        <a class="hero-axis ha-ai" href="#research-ai">
+        <a class="hero-axis ha-ai" href="/about/#research-ai">
           <span class="ha-top"><span class="ha-num">01</span><span class="ha-en">Artificial Intelligence</span></span>
           <span class="ha-name">AI</span>
           <span class="ha-desc">생성형 AI · 업무 자동화 · 멀티에이전트 워크플로우</span>
         </a>
-        <a class="hero-axis ha-culture" href="#research-culture">
+        <a class="hero-axis ha-culture" href="/about/#research-culture">
           <span class="ha-top"><span class="ha-num">02</span><span class="ha-en">Culture</span></span>
           <span class="ha-name">문화</span>
           <span class="ha-desc">디지털 문화 · 서사 · 출판 · 콘텐츠 생태계</span>
         </a>
-        <a class="hero-axis ha-media" href="#research-media">
+        <a class="hero-axis ha-media" href="/about/#research-media">
           <span class="ha-top"><span class="ha-num">03</span><span class="ha-en">Media</span></span>
           <span class="ha-name">미디어</span>
           <span class="ha-desc">영상 · 플랫폼 · 데이터 기반 미디어 전략</span>
         </a>
-        <a class="hero-axis ha-pr" href="#research-pr">
+        <a class="hero-axis ha-pr" href="/about/#research-pr">
           <span class="ha-top"><span class="ha-num">04</span><span class="ha-en">Public Relations</span></span>
           <span class="ha-name">홍보</span>
           <span class="ha-desc">공공·기관 소통 · 위기관리 · 성과 기반 커뮤니케이션</span>
@@ -128,101 +129,10 @@
       </nav>
     </section>
 
-    <section class="section section--ink" id="about" aria-labelledby="aboutTitle">
-      <div class="wrap section-grid">
-        <header class="section-head">
-          <p class="section-kicker"><span class="section-num">01</span><span class="section-label">ABOUT · 연구소 소개</span></p>
-          <h2 class="section-title" id="aboutTitle">시대와 사람을 잇는 <br>소통 연구소</h2>
-          <p class="section-lead">한국미디어정보문화연구소(KiMiC, Korea Institute of Media Information and Culture)는 AI, 문화, 미디어, 홍보를 따로 떼어 보지 않고 하나의 소통 지형으로 연구합니다.</p>
-        </header>
-
-        <div class="section-body">
-          <div class="mission">
-            <p class="mission-label"><span class="tri-rule" aria-hidden="true"><i></i><i></i><i></i></span>MISSION · 목표</p>
-            <p class="mission-text">AI · 문화 · 미디어 · 홍보 등 <em>소통커뮤니케이션 전반</em>에 대한 연구를 통해, 보다 <em>효율적인 소통 퍼포먼스</em>를 구현합니다.</p>
-          </div>
-
-          <div class="about-cols">
-            <p>현장에서 얻은 언어와 검증된 자료를 함께 놓고, 소통이 실제로 작동하는 조건을 찾습니다. 기술의 속도, 사람과 콘텐츠가 축적되는 방식, 메시지가 흐르는 통로, 조직이 세상과 만나는 접점을 한자리에서 다룹니다.</p>
-            <p>KiMiC는 연구의 결과를 매거진과 책, 채널로 나누어 공개합니다.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section--paper" id="research" aria-labelledby="researchTitle">
-      <div class="wrap">
-        <header class="research-head">
-          <div class="research-head-main">
-            <p class="section-kicker"><span class="section-num">02</span><span class="section-label">RESEARCH · 연구 영역</span></p>
-            <h2 class="section-title" id="researchTitle">소통을 이루는 네 개의 축,<br>한 지형에서 연구합니다</h2>
-          </div>
-          <div class="research-head-side">
-            <img class="research-mark" src="assets/kimic-symbol.svg" width="72" height="67" alt="" aria-hidden="true" loading="lazy">
-            <p class="section-lead">AI, 문화, 미디어, 홍보는 소통커뮤니케이션을 이루는 네 개의 축입니다. KiMiC는 어느 한 축에 치우치지 않고, 네 영역이 맞물리는 지점에서 연구 주제를 찾습니다.</p>
-          </div>
-        </header>
-
-        <div class="axes-grid">
-          <article class="axis axis--ai" id="research-ai" aria-labelledby="axisAiTitle">
-            <div class="axis-top">
-              <span class="axis-num">01</span>
-              <span class="axis-en">Artificial Intelligence</span>
-            </div>
-            <h3 class="axis-title" id="axisAiTitle">AI</h3>
-            <p class="axis-sub">생성형 AI · 업무 자동화 · 멀티에이전트 워크플로우 연구</p>
-            <p class="axis-desc">생성형 AI가 글과 영상, 일의 순서를 바꾸는 방식을 연구합니다. 사람이 판단하고 에이전트가 반복을 맡는 멀티에이전트 워크플로우, 업무 자동화의 실무 설계를 다룹니다.</p>
-            <ul class="axis-tags" aria-label="주요 연구 키워드">
-              <li>생성형 AI</li><li>업무 자동화</li><li>멀티에이전트 워크플로우</li>
-            </ul>
-          </article>
-
-          <article class="axis axis--culture" id="research-culture" aria-labelledby="axisCultureTitle">
-            <div class="axis-top">
-              <span class="axis-num">02</span>
-              <span class="axis-en">Culture</span>
-            </div>
-            <h3 class="axis-title" id="axisCultureTitle">문화</h3>
-            <p class="axis-sub">디지털 문화 · 서사 · 출판 · 콘텐츠 생태계</p>
-            <p class="axis-desc">디지털 환경에서 이야기가 만들어지고 오래 남는 방식을 봅니다. 서사와 출판, 콘텐츠 생태계의 변화를 연구하며 소통의 언어를 넓힙니다.</p>
-            <ul class="axis-tags" aria-label="주요 연구 키워드">
-              <li>디지털 문화</li><li>서사</li><li>출판</li><li>콘텐츠 생태계</li>
-            </ul>
-          </article>
-
-          <article class="axis axis--media" id="research-media" aria-labelledby="axisMediaTitle">
-            <div class="axis-top">
-              <span class="axis-num">03</span>
-              <span class="axis-en">Media</span>
-            </div>
-            <h3 class="axis-title" id="axisMediaTitle">미디어</h3>
-            <p class="axis-sub">영상 · 플랫폼 · 데이터 기반 미디어 전략</p>
-            <p class="axis-desc">영상과 플랫폼, 데이터가 만나는 지점에서 미디어 전략을 연구합니다. 메시지가 어떤 통로와 형식으로 흐를 때 더 오래 닿는지 살핍니다.</p>
-            <ul class="axis-tags" aria-label="주요 연구 키워드">
-              <li>영상</li><li>플랫폼</li><li>데이터</li><li>미디어 전략</li>
-            </ul>
-          </article>
-
-          <article class="axis axis--pr" id="research-pr" aria-labelledby="axisPrTitle">
-            <div class="axis-top">
-              <span class="axis-num">04</span>
-              <span class="axis-en">Public Relations</span>
-            </div>
-            <h3 class="axis-title" id="axisPrTitle">홍보</h3>
-            <p class="axis-sub">공공·기관 소통 · 위기관리 · 성과 기반 커뮤니케이션</p>
-            <p class="axis-desc">공공과 기관이 시민, 구성원과 신뢰를 쌓는 과정을 연구합니다. 위기관리와 성과 기반 커뮤니케이션처럼 현장에서 작동하는 소통의 방법을 다룹니다.</p>
-            <ul class="axis-tags" aria-label="주요 연구 키워드">
-              <li>공공·기관 소통</li><li>위기관리</li><li>성과 기반 커뮤니케이션</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
     <section class="section section--sand" id="magazine" aria-labelledby="magazineTitle">
       <div class="wrap section-grid">
         <header class="section-head">
-          <p class="section-kicker"><span class="section-num">03</span><span class="section-label">MAGAZINE · 매거진</span></p>
+          <p class="section-kicker"><span class="section-num">01</span><span class="section-label">MAGAZINE · 매거진</span></p>
           <h2 class="section-title" id="magazineTitle">세 갈래 트랙으로 읽는<br>소통 매거진</h2>
           <p class="section-lead">AI, 문화, 미디어, 홍보의 눈으로 소통커뮤니케이션의 변화를 읽는 3대 매거진입니다. 2026년 12월 29일 창간호 No.01 세 편을 발행했고, 매주 월·수·금요일 새 호가 쌓입니다.</p>
         </header>
@@ -406,7 +316,7 @@
 <section class="section section--ink colsec" id="column" aria-labelledby="columnTitle">
   <div class="wrap">
     <header class="colsec-top">
-      <p class="section-kicker"><span class="section-num">04</span><span class="section-label">COLUMN · 최형일 교수의 AI칼럼</span></p>
+      <p class="section-kicker"><span class="section-num">02</span><span class="section-label">COLUMN · 최형일 교수의 AI칼럼</span></p>
       <div class="colsec-headrow">
         <h2 class="section-title colsec-title" id="columnTitle">시대와 상황을 보는 남다른 안목을 <br>여러분과 나눕니다.</h2>
         <div class="colsec-headside">
@@ -483,7 +393,7 @@
     <section class="section section--paper" id="books" aria-labelledby="booksTitle">
       <div class="wrap section-grid">
         <header class="section-head">
-          <p class="section-kicker"><span class="section-num">05</span><span class="section-label">BOOKS · 출간</span></p>
+          <p class="section-kicker"><span class="section-num">03</span><span class="section-label">BOOKS · 출간</span></p>
           <h2 class="section-title" id="booksTitle">현장의 이야기를 <br>책으로 엮습니다</h2>
           <p class="section-lead">연구소의 시선과 현장의 언어를 책으로 엮습니다. 두 권의 책이 출간을 준비하고 있으며, 일정이 확정되는 대로 이곳에서 가장 먼저 알립니다.</p>
         </header>
@@ -493,12 +403,12 @@
             <article class="book book--guide" aria-labelledby="bookGuideTitle">
               <img class="book-cover book-cover--guide" src="assets/books/book-guide-cover.jpg" width="720" height="1058" alt="《예산은 없는데 홍보하래요》 앞표지 — 신규 홍보담당자를 위한 공공기관 홍보 실무 가이드" loading="lazy" decoding="async">
               <div class="book-info">
-                <p class="book-tags"><span class="badge badge--purple">홍보 실무서</span><span class="badge badge--wait">가제 · 출간 준비 중</span></p>
+                <p class="book-tags"><span class="badge badge--purple">홍보 실무서</span><span class="badge badge--wait">출간 준비 중</span></p>
                 <h3 class="book-title" id="bookGuideTitle">예산은 없는데 홍보하래요</h3>
-                <p class="book-sub">예산 없는 홍보 현장의 순서와 문장</p>
-                <p class="book-desc">예산과 인력이 넉넉하지 않은 홍보 현장에서, 무엇부터 어떻게 시작할지 순서를 짚은 실무서입니다. 출간 준비 중이며, 본문은 아직 공개하지 않습니다.</p>
+                <p class="book-sub">신규 홍보담당자를 위한 공공기관 홍보 실무 가이드</p>
+                <p class="book-desc">인수인계는 포스트잇 한 장뿐이었던 신규 담당자가 첫날부터 기획·보도자료·SNS·유튜브·위기대응까지 바로 따라 하는 공공기관 홍보 실무서입니다.</p>
                 <dl class="book-meta">
-                  <div><dt>형태</dt><dd>홍보 실무서 · 제목 가제</dd></div>
+                  <div><dt>형태</dt><dd>홍보 실무서</dd></div>
                   <div><dt>상태</dt><dd>출간 준비 중</dd></div>
                 </dl>
                 <p class="book-keywords">공공홍보 <span>·</span> 캠페인 <span>·</span> 위기 대응 <span>·</span> 체크리스트</p>
@@ -519,8 +429,6 @@
               <img class="book-cover book-cover--essay" src="assets/books/book-essay-cover.jpg" width="720" height="1066" alt="《먼지가 앉으니 이야기가 생겼다》 앞표지 — 어중간한 중년이 나에게 건넨 처방전" loading="lazy" decoding="async">
             </article>
           </div>
-
-          <p class="books-note">도서 소개와 출간 일정은 확정되는 대로 업데이트합니다.</p>
         </div>
       </div>
     </section>
@@ -528,7 +436,7 @@
     <section class="section section--ink" id="channels" aria-labelledby="channelsTitle">
       <div class="wrap section-grid">
         <header class="section-head">
-          <p class="section-kicker"><span class="section-num">06</span><span class="section-label">CHANNELS · 채널</span></p>
+          <p class="section-kicker"><span class="section-num">04</span><span class="section-label">CHANNELS · 채널</span></p>
           <h2 class="section-title" id="channelsTitle">연구소가 만나는 곳</h2>
           <p class="section-lead">이미 열려 있는 채널은 바로 이어지고, 준비 중인 채널은 개설되는 대로 이 자리에서 연결합니다.</p>
         </header>
@@ -597,7 +505,7 @@
     <section class="section section--sand" id="contact" aria-labelledby="contactTitle">
       <div class="wrap section-grid">
         <header class="section-head">
-          <p class="section-kicker"><span class="section-num">07</span><span class="section-label">CONTACT · 문의</span></p>
+          <p class="section-kicker"><span class="section-num">05</span><span class="section-label">CONTACT · 문의</span></p>
           <h2 class="section-title" id="contactTitle">강연 · 자문 · 기고 ·<br>연구 협업</h2>
           <p class="section-lead">소통커뮤니케이션을 주제로 강의와 자문, 기고와 협업 제안을 받습니다. 아래 메일 주소를 누르면 보내는 방법을 고를 수 있습니다.</p>
         </header>
@@ -645,8 +553,6 @@
       </div>
       <nav class="footer-nav" aria-label="푸터 메뉴">
         <ul>
-          <li><a href="#about">연구소</a></li>
-          <li><a href="#research">연구 영역</a></li>
           <li><a href="#magazine">매거진</a></li>
           <li><a href="/magazine/issue01/">매거진 허브</a></li>
           <li><a href="/newsroom/">뉴스룸</a></li>
@@ -654,6 +560,8 @@
           <li><a href="#books">출간</a></li>
           <li><a href="#channels">채널</a></li>
           <li><a href="#contact">문의</a></li>
+          <li><a href="/about/">연구소 소개</a></li>
+          <li><a href="/about/#research">연구 영역</a></li>
           <li><a href="/about/editorial/">편집 원칙</a></li>
           <li><a href="/privacy/">개인정보처리방침</a></li>
         </ul>
