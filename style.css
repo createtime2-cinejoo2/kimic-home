@@ -1611,6 +1611,28 @@ button {
   color: var(--line-strong);
 }
 
+.book-preview-link {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 20px;
+  padding: 8px 16px;
+  border: 1px solid var(--purple);
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: 0.01em;
+  color: var(--purple-deep);
+  text-decoration: none;
+  transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
+}
+
+.book-preview-link:hover,
+.book-preview-link:focus-visible {
+  background: var(--purple);
+  border-color: var(--purple);
+  color: #fff;
+}
+
 /* --------------------------------------------------------------------------
    05 Channels (dark)
    -------------------------------------------------------------------------- */
