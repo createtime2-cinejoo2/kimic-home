@@ -17,7 +17,7 @@
     ai: 'AI × 퍼포먼스',
     pr: '홍보·마케팅',
     culture: '문화정책·지원금',
-    briefing: '매일 아침 브리핑'
+    briefing: '월·수·금 이메일 브리핑'
   };
 
   var SUBSCRIBE_ENDPOINT = 'https://script.google.com/macros/s/AKfycbw7UXMM7q2josIYW-xLZ_IM3AfcxOeiRY7Ylz6YaxIYUZVEET6fM2BOe_-p_npL8s8tIA/exec';
@@ -31,6 +31,7 @@
     invalidEmail: '올바른 이메일 주소를 입력해 주세요.',
     noTracks: '관심 트랙을 하나 이상 선택해 주세요.',
     noConsent: '개인정보 수집·이용 동의가 필요해요.',
+    noOverseas: '개인정보 국외 이전(Google Sheets, 미국) 동의가 필요해요.',
     busy: '지금 신청이 몰리고 있어요. 잠시 뒤 다시 시도해 주세요.',
     error: '지금은 신청을 접수하지 못했어요. 잠시 뒤 다시 시도하시거나 cinejoo2@kimic.kr 로 알려 주세요.',
     network: '인터넷 연결을 확인한 뒤 다시 시도해 주세요.'
@@ -160,6 +161,7 @@
     if (!form) { return; }
     var emailInput = form.querySelector('input[name="email"]');
     var consentInput = form.querySelector('input[name="consent"]');
+    var overseasInput = form.querySelector('input[name="overseas"]');
     var honeypot = form.querySelector('input[name="website"]');
     var submitBtn = form.querySelector('.sub-submit');
     var sending = false;
@@ -177,6 +179,7 @@
         if (box.checked) { tracks.push(box.value); }
       });
       var consent = !!(consentInput && consentInput.checked);
+      var overseas = !!(overseasInput && overseasInput.checked);
 
       if (emailInput) { emailInput.removeAttribute('aria-invalid'); }
 
@@ -197,12 +200,18 @@
         if (consentInput) { consentInput.focus(); }
         return;
       }
+      if (!overseas) {
+        setStatus(form, 'error', MSG.noOverseas);
+        if (overseasInput) { overseasInput.focus(); }
+        return;
+      }
 
       var payload = {
         action: 'subscribe',
         email: email,
         tracks: tracks,
         consent: true,
+        overseas: true,
         source: form.getAttribute('data-source') || 'newsroom',
         website: honeypot ? String(honeypot.value || '') : ''
       };

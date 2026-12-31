@@ -1669,9 +1669,14 @@ button {
 .sub-tracks .sub-check--culture.is-checked .sub-check-box { background: var(--orange); border-color: var(--orange-deep); }
 
 .sub-check--consent {
+  display: flex;
   align-items: flex-start;
   font-size: 12.5px;
   gap: 9px;
+}
+
+.sub-check--consent + .sub-check--consent {
+  margin-top: 10px;
 }
 
 .sub-check--consent .sub-check-text {
@@ -1687,6 +1692,13 @@ button {
   font-weight: 500;
   line-height: 1.55;
   color: var(--ink-mute);
+}
+
+.sub-consent-detail a {
+  color: var(--purple-deep);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .sub-check--consent input:checked + .sub-check-box {

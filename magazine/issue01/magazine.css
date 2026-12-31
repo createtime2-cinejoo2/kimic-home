@@ -1030,8 +1030,8 @@ button {
 }
 
 .sched-dot--mon { background: var(--orange); }
-.sched-dot--tue { background: var(--green); }
-.sched-dot--thu { background: var(--purple); }
+.sched-dot--wed { background: var(--green); }
+.sched-dot--fri { background: var(--purple); }
 
 .newsletter {
   position: relative;
