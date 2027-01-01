@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>기술 발전과 인간의 삶 변천사 — 최형일 교수의 AI칼럼 2호 | KiMiC</title>
-<meta name="description" content="최형일 숭실대학교 명예교수가 2025년 8월 데일리안 기고에서 짚은 기술 변천의 역사를, KiMiC의 네 축(AI·미디어·문화·마케팅)으로 다시 읽고 원문 전문을 함께 싣습니다.">
+<meta name="description" content="최형일 숭실대학교 명예교수가 2025년 8월 데일리안에 기고한 「기술 발전과 인간의 삶 변천사 – 생존에서 협력, 그리고 책임으로」 원문 전문을 교수님의 동의를 받아 그대로 싣습니다.">
 <link rel="canonical" href="https://kimic.kr/magazine/column/column_02.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KiMiC · 한국미디어정보문화연구소">
 <meta property="og:title" content="기술 발전과 인간의 삶 변천사 — 최형일 교수의 AI칼럼 2호">
-<meta property="og:description" content="석기에서 AI 협업 시대까지, 기술이 인간의 역할을 어떻게 바꿔 왔는지. 최형일 숭실대학교 명예교수 기고문을 KiMiC의 네 축으로 다시 읽습니다.">
+<meta property="og:description" content="생존에서 협력, 그리고 책임으로. 최형일 숭실대학교 명예교수가 데일리안에 기고한 원문 전문을 교수님의 동의를 받아 그대로 싣습니다.">
 <meta property="og:image" content="https://kimic.kr/magazine/column/banner_a_dark.png">
 <meta property="og:url" content="https://kimic.kr/magazine/column/column_02.html">
 <link rel="icon" href="assets/kimic-symbol.svg" type="image/svg+xml">
@@ -96,66 +96,34 @@
   .hero-photo figcaption { margin-top: 14px; font-size: 0.72rem; line-height: 1.65; color: rgba(250, 247, 242, 0.56); text-align: center; }
   .hero-photo figcaption strong { display: block; margin-bottom: 2px; font-size: 0.8rem; font-weight: 600; color: #F3EEF7; }
 
-  /* ── article layout ── */
-  .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px); align-items: start; }
-  .rail { position: sticky; top: 88px; }
-  .rail-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; color: var(--ink-mute); }
-  .rail-list { margin-top: 14px; border-top: 1px solid var(--line); }
-  .rail-list li { border-bottom: 1px solid var(--line); }
-  .rail-list a { display: flex; gap: 10px; padding: 10px 0; font-size: 0.82rem; line-height: 1.5; color: var(--ink-soft); text-decoration: none; }
-  .rail-list a:hover, .rail-list a:focus-visible { color: var(--purple-deep); }
-  .rail-list .rl-num { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; color: var(--purple); font-variant-numeric: tabular-nums; padding-top: 2px; }
-  .rail-note { margin-top: 18px; font-size: 0.72rem; line-height: 1.75; color: var(--ink-mute); }
+  /* ── op-ed column (원문 전용) ── */
+  .oped { max-width: 860px; margin: 0 auto; padding-top: clamp(36px, 4.6vw, 64px); padding-bottom: clamp(48px, 6vw, 88px); }
 
-  .article { max-width: 760px; min-width: 0; }
-  .lede { font-size: clamp(1.05rem, 0.98rem + 0.3vw, 1.2rem); line-height: 1.9; color: var(--ink); }
-  .lede strong { font-weight: 700; }
-  .lede em { font-style: normal; color: var(--purple-deep); font-weight: 600; }
-
-  .chapter { margin-top: clamp(44px, 5vw, 68px); padding-top: 26px; border-top: 1px solid var(--line); }
-  .ch-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; }
-  .ch-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 4px 7px; background: var(--ink); color: var(--paper); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; }
-  .ch-title { font-size: clamp(1.32rem, 1.1rem + 0.8vw, 1.72rem); font-weight: 700; line-height: 1.4; letter-spacing: -0.025em; }
-
-  .points > li { position: relative; padding-left: 20px; margin-top: 14px; font-size: 1rem; line-height: 1.9; color: var(--ink-soft); }
-  .points > li:first-child { margin-top: 0; }
-  .points > li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 8px; height: 2px; background: var(--purple); }
-  .points strong { font-weight: 700; color: var(--ink); }
-  .points .p-tag { color: var(--purple-deep); font-weight: 700; }
-  .sub-list { margin-top: 8px; }
-  .sub-list li { position: relative; padding-left: 16px; margin-top: 6px; font-size: 0.94rem; line-height: 1.8; color: var(--ink-soft); }
-  .sub-list li::before { content: ""; position: absolute; left: 2px; top: 0.8em; width: 5px; height: 5px; border-radius: 50%; border: 1px solid var(--orange-deep); }
-
-  .q-list { counter-reset: q; }
-  .q-list li { position: relative; padding: 16px 0 16px 54px; border-top: 1px solid var(--line); font-size: 1.02rem; line-height: 1.8; color: var(--ink); }
-  .q-list li:last-child { border-bottom: 1px solid var(--line); }
-  .q-list li::before { counter-increment: q; content: "Q" counter(q); position: absolute; left: 0; top: 18px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; color: var(--orange-deep); }
-
-  .refs li { margin-top: 10px; padding-left: 24px; position: relative; font-size: 0.88rem; line-height: 1.75; color: var(--ink-soft); }
-  .refs li:first-child { margin-top: 0; }
-  .refs li::before { content: attr(data-n); position: absolute; left: 0; top: 0; font-weight: 700; color: var(--purple); font-size: 0.82rem; }
-  .refs a { color: var(--purple-deep); word-break: break-all; }
-
-  .src-box { padding: 20px 22px; background: var(--paper-card); border: 1px solid var(--line); border-left: 3px solid var(--orange); }
-  .src-box p { font-size: 0.88rem; line-height: 1.8; color: var(--ink-soft); }
-  .src-box p + p { margin-top: 8px; }
-  .src-box a { color: var(--purple-deep); word-break: break-all; }
+  .oped-label { display: flex; align-items: center; gap: 10px; font-size: 1.04rem; font-weight: 800; letter-spacing: -0.01em; color: var(--purple-deep); }
+  .oped-label::before { content: ""; flex: none; width: 22px; height: 3px; background: var(--orange); }
 
   /* ── original text ── */
-  .orig-card { padding: clamp(22px, 3.4vw, 36px) clamp(18px, 3vw, 34px); background: var(--paper-card); border: 1px solid var(--line); border-top: 3px solid var(--gold); }
-  .orig-notice { font-size: 0.9rem; line-height: 1.85; color: var(--ink-soft); padding-bottom: 12px; border-bottom: 1px dashed var(--line); }
-  .orig-link { margin-top: 8px; font-size: 0.76rem; line-height: 1.7; color: var(--ink-mute); }
-  .orig-link a { color: var(--purple-deep); word-break: break-all; }
-  .orig-body { margin-top: 22px; }
-  .orig-body p { margin-top: 14px; font-size: 0.98rem; line-height: 1.95; color: var(--ink); }
+  .orig-card { padding: clamp(24px, 4vw, 54px) clamp(19px, 4.4vw, 58px) clamp(22px, 3.2vw, 40px); background: var(--paper-card); border: 1px solid var(--line); border-top: 4px solid var(--gold); }
+  .orig-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .orig-tag { display: inline-flex; align-items: center; gap: 10px; font-size: 1rem; font-weight: 800; letter-spacing: 0.02em; color: var(--purple-deep); }
+  .orig-tag::before { content: ""; flex: none; width: 22px; height: 3px; background: var(--orange); }
+  .orig-date { font-size: 0.8rem; line-height: 1.6; letter-spacing: 0.01em; color: var(--ink-mute); }
+  .orig-body { margin-top: 28px; }
+  .orig-body p { margin-top: 1.22em; font-size: 1.08rem; line-height: 2; letter-spacing: -0.012em; color: var(--ink); }
   .orig-body p:first-child { margin-top: 0; }
-  .orig-sub { margin: 28px 0 0; padding-left: 12px; border-left: 3px solid var(--orange); font-size: 1.04rem; font-weight: 700; line-height: 1.5; letter-spacing: -0.02em; color: var(--purple-deep); }
-  .orig-sub + p { margin-top: 10px; }
-  .orig-bio { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.84rem; line-height: 1.85; color: var(--ink-mute); }
-  .orig-bio .ob-kicker { display: block; margin-bottom: 4px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; color: var(--ink-mute); }
-  .orig-bio strong { display: block; font-size: 0.92rem; font-weight: 700; color: var(--ink-soft); }
-  .orig-foot { margin-top: 18px; font-size: 0.76rem; line-height: 1.75; color: var(--ink-mute); }
-  .pager .next-card + .next-label { margin-top: 22px; }
+  .orig-sub { margin: 38px 0 0; padding-left: 14px; border-left: 4px solid var(--orange); font-size: 1.3rem; font-weight: 800; line-height: 1.45; letter-spacing: -0.02em; color: var(--purple-deep); }
+  .orig-sub + p { margin-top: 12px; }
+  .orig-bio { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.9rem; line-height: 1.9; color: var(--ink-mute); }
+  .orig-bio .ob-kicker { display: block; margin-bottom: 4px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em; color: var(--ink-mute); }
+  .orig-bio strong { display: block; font-size: 0.96rem; font-weight: 700; color: var(--ink-soft); }
+  .orig-foot { margin-top: 24px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: 0.78rem; line-height: 1.75; color: var(--ink-mute); }
+
+  /* ── source / copyright ── */
+  .oped-src { margin-top: clamp(34px, 4.2vw, 54px); }
+  .src-box { margin-top: 14px; padding: 20px 22px; background: var(--paper-card); border: 1px solid var(--line); border-left: 3px solid var(--orange); }
+  .src-box p { font-size: 0.9rem; line-height: 1.85; color: var(--ink-soft); }
+  .src-box p + p { margin-top: 8px; }
+  .src-box a { color: var(--purple-deep); word-break: break-all; }
 
   /* ── author card ── */
   .author { margin-top: clamp(48px, 5vw, 72px); padding: clamp(24px, 3vw, 36px); background: var(--paper-2); border-top: 3px solid var(--purple); display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 24px; align-items: start; }
@@ -194,10 +162,6 @@
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; align-items: start; }
     .hero-photo { width: 190px; }
-    .layout { grid-template-columns: 1fr; }
-    .rail { position: static; }
-    .rail-list { display: none; }
-    .rail-note { margin-top: 8px; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
@@ -239,7 +203,7 @@
               <span class="hm-sep" aria-hidden="true"></span>
               <span>한국미디어정보문화연구소 고문</span>
               <span class="hm-sep" aria-hidden="true"></span>
-              <span>발행 2026-12-31</span>
+              <span>발행 2027. 1. 1.</span>
               <span class="hm-sep" aria-hidden="true"></span>
               <span>원문 데일리안 · 2025-08-23</span>
             </p>
@@ -253,76 +217,14 @@
         </div>
       </header>
 
-      <div class="wrap layout">
-        <aside class="rail" aria-label="이 칼럼의 차례">
-          <p class="rail-label">CONTENTS · 차례</p>
-          <ul class="rail-list">
-            <li><a href="#ch1"><span class="rl-num">01</span>칼럼의 핵심 논지</a></li>
-            <li><a href="#ch2"><span class="rl-num">02</span>KiMiC 4축 해설</a></li>
-            <li><a href="#ch3"><span class="rl-num">03</span>우리 현장 질문 세 가지</a></li>
-            <li><a href="#ch4"><span class="rl-num">04</span>한계와 반론</a></li>
-            <li><a href="#ch5"><span class="rl-num">05</span>원문과 저작 안내</a></li>
-            <li><a href="#orig"><span class="rl-num">06</span>원문 전문</a></li>
-          </ul>
-          <p class="rail-note">핵심 논지를 요약하고 KiMiC의 네 축으로 해설한 뒤, 최형일 교수의 동의를 받아 06번 항목에 원문 전문을 함께 싣습니다.</p>
-        </aside>
-
-        <div class="article">
-          <p class="lede"><strong>인류의 역사는 곧 기술의 역사다.</strong> 최형일 숭실대학교 명예교수는 2025년 8월 23일 데일리안 기고에서 불과 석기에서 인공지능·로봇의 오늘까지를 한 줄로 꿰어, 기술이 인간의 역할을 어떻게 바꿔 왔는지 짚는다. 이 칼럼은 그 논지를 요약하고, KiMiC의 네 축(<em>AI·미디어·문화·마케팅</em>)으로 다시 읽는다. <em>원문 전문은 글 하단에 함께 싣는다.</em></p>
-
-          <section class="chapter" id="ch1" aria-labelledby="ch1t">
-            <div class="ch-head"><span class="ch-num">01</span><h2 class="ch-title" id="ch1t">칼럼의 핵심 논지</h2></div>
-            <ul class="points">
-              <li><strong>기술의 역사로 읽는 인류의 역사</strong> — 불과 석기는 생존을 위한 도구였고, 과학혁명과 산업혁명은 증기기관·철도·전신으로 생산과 이동, 통신을 바꿔 문명을 도약시켰다. 전기와 가전, 자동차·라디오·전화는 일상의 풍경을 바꿨고, 컴퓨터·인터넷·스마트폰의 디지털 혁명은 정보의 민주화와 원격 협업을 열었다.</li>
-              <li><strong>AI와 4차 산업혁명 — 협업의 시대</strong> — AI는 의료영상 분석, 법률문서 검토, 맞춤형 교육, 교통 최적화에서 인간의 업무를 돕거나 일부를 대신한다. 의사는 AI 진단을 토대로 최종 결정을 내리고, 변호사는 AI가 정리한 법령으로 전략을 세운다. 공장·물류센터·돌봄 현장의 휴머노이드 로봇, 무인 로보택시와 자율주행 트럭은 AI가 인간 곁의 ‘협력자’로 자리 잡는 대표 사례다.</li>
-              <li><strong>발전의 그늘</strong> — 기술 격차가 낳는 새로운 불평등, 개인정보 유출과 사생활 침해, 자동화로 인한 직종 전환의 부담, 데이터센터 전력 사용과 대량 생산·폐기 과정의 환경 부담.</li>
-              <li><strong>결론 — 미래를 향한 선택</strong> — 기술은 그 자체로 선도 악도 아니며, 어떻게 활용하느냐에 따라 결과가 갈린다. 경쟁과 효율만 좇을 것인지, 윤리와 지속가능성을 함께 볼 것인지가 우리의 몫이다. 기술이 인간을 대체하는 세상이 아니라 인간과 기술이 상호 보완하는 세상을 선택하자는 것이 칼럼의 마무리다.</li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch2" aria-labelledby="ch2t">
-            <div class="ch-head"><span class="ch-num">02</span><h2 class="ch-title" id="ch2t">KiMiC 4축 해설</h2></div>
-            <ul class="points">
-              <li><span class="p-tag">AI — 기술은 ‘대체’가 아니라 ‘협력자’로 자리 잡는다.</span> 칼럼이 든 현장은 의료영상 분석·법률문서 검토·맞춤형 교육·교통 최적화다. 어느 경우에도 최종 결정은 의사와 변호사의 자리에 남는다. 도입 전에 정할 질문은 기능의 유무가 아니라 <strong>최종 판단과 책임이 누구에게 남는가</strong>다.</li>
-              <li><span class="p-tag">미디어 — 정보의 민주화 다음 질문은 신뢰다.</span> 인터넷과 스마트폰이 정보의 민주화와 원격 협업, 글로벌 네트워크를 열었다. 이제 AI가 요약·검토·분석을 맡는 자리에서 미디어의 과제는 기계가 거친 정보와 사람이 확인한 정보를 구분해 표시하고, 그 기록을 남기는 일이다.</li>
-              <li><span class="p-tag">문화 — 기술의 변천사는 곧 생활문화의 변천사다.</span> 불가에 둘러앉아 고기를 나누던 밤, 임금으로 기차표를 사서 옆 도시의 친척을 찾던 일상, 세탁기와 라디오가 바꾼 가정 풍경. 문화정책의 시선에서 기술사는 ‘새 기술이 들어올 때 무엇이 사라지고 무엇이 새로 생겼는가’를 기록하는 일의 연속이며, 그 그늘(격차·사생활 침해·직종 전환)을 함께 적어 두어야 한다.</li>
-              <li><span class="p-tag">마케팅 — ‘책임 있는 사용’을 보여 주는 쪽이 신뢰를 얻는다.</span> 칼럼은 기술 격차와 개인정보 침해, 환경 부담을 발전의 그늘로 꼽는다. AI를 내세우는 캠페인일수록 무엇을 자동화하지 않을 것인지, 데이터를 어디까지 쓰고 폐기하는지를 같은 목소리로 밝힐 때 설득력이 생긴다. <strong>실무 한 수</strong>: AI 활용 보도자료와 안내문에 ‘사람이 최종 확인하는 단계’와 ‘데이터 사용·폐기 범위’ 두 줄을 고정 항목으로 넣는다.</li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch3" aria-labelledby="ch3t">
-            <div class="ch-head"><span class="ch-num">03</span><h2 class="ch-title" id="ch3t">우리 현장 질문 세 가지</h2></div>
-            <ol class="q-list">
-              <li>우리 현장에서 AI가 보조하고 사람이 최종 결정을 내려야 할 지점은 어디인가.</li>
-              <li>기술 격차·개인정보·직종 전환의 그늘을 누가, 어떤 기록으로 책임질 것인가.</li>
-              <li>우리가 도입한 기술은 ‘생존·편리·협력’ 중 어디까지 와 있고, 다음 단계에서 무엇을 자동화하지 않을 것인가.</li>
-            </ol>
-          </section>
-
-          <section class="chapter" id="ch4" aria-labelledby="ch4t">
-            <div class="ch-head"><span class="ch-num">04</span><h2 class="ch-title" id="ch4t">한계와 반론</h2></div>
-            <ul class="points">
-              <li>기술 사변의 흐름을 짚은 에세이형 칼럼으로, 개별 수치·사례의 출처 표기가 본문에 없다.</li>
-              <li>인용 사례(휴머노이드 로봇·로보택시·자율주행 트럭 등)는 2025년 8월 발행 시점의 공개 사례 기준이므로, 오늘 시점의 현황으로 옮길 때는 재확인이 필요하다.</li>
-              <li>반론: 기술 변천을 ‘생존 → 편리 → 협력 → 책임’으로 이어지는 단계로 읽으면, 단계마다 전환의 비용을 누가 치렀는지(농촌을 떠난 공장 노동자, 직종 전환에서 밀려난 사람)가 흐려질 수 있다. 칼럼도 그늘을 짚지만, 단계론 자체가 발전의 연속성을 강조하는 서술이라는 점은 함께 읽어야 한다.</li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch5" aria-labelledby="ch5t">
-            <div class="ch-head"><span class="ch-num">05</span><h2 class="ch-title" id="ch5t">원문과 저작 안내</h2></div>
-            <div class="src-box">
-              <p><strong>원문</strong> · 최형일(숭실대학교 명예교수), 「[기고] 기술 발전과 인간의 삶 변천사 – 생존에서 협력, 그리고 책임으로」, 데일리안, 2025-08-23 10:53. <a href="https://www.dailian.co.kr/news/view/1539368/" target="_blank" rel="noopener noreferrer">https://www.dailian.co.kr/news/view/1539368/</a></p>
-              <p>이 글은 원문의 핵심 논지를 요약하고 KiMiC 편집부의 해설을 더한 것입니다. 글 하단(06)에 최형일 숭실대학교 명예교수의 동의를 받아 원문 전문을 함께 게재합니다.</p>
-              <p>기준일 2026-12-31. 2호는 2025년 8월 기고문으로, 발행 시점의 사례를 기준으로 한 배경 자료입니다. 오늘 시점의 최신 수치·사례는 본문에서 보강하지 않았으며 별도 확인이 필요합니다.</p>
-            </div>
-          </section>
-
-          <section class="chapter orig-section" id="orig" aria-labelledby="origTitle">
-            <div class="ch-head"><span class="ch-num">06</span><h2 class="ch-title" id="origTitle">원문 전문</h2></div>
-            <div class="orig-card">
-              <p class="orig-notice">이 글은 최형일 숭실대학교 명예교수의 동의를 받아 원문 전문을 함께 게재합니다. (최초 게재: 데일리안 · 2025-08-23)</p>
-              <p class="orig-link"><a href="https://www.dailian.co.kr/news/view/1539368/" target="_blank" rel="noopener noreferrer">원문 링크 · dailian.co.kr/news/view/1539368 <span aria-hidden="true">↗</span></a></p>
-              <div class="orig-body">
+      <div class="wrap">
+        <div class="oped">
+          <article class="orig-card" aria-label="최형일 교수 칼럼 원문">
+            <header class="orig-head">
+              <p class="orig-tag">원문 전문</p>
+              <p class="orig-date">데일리안 · 2025-08-23 10:53</p>
+            </header>
+            <div class="orig-body">
         <p>인류의 역사는 곧 기술의 역사라고 할 수 있다. 불을 피우고 돌을 갈던 시절부터 인공지능과 로봇이 주도하는 오늘날까지, 기술은 인간의 생존과 자유, 그리고 삶의 질을 결정짓는 핵심 요소로 작용해왔다. 시대마다 우리는 새로운 기술을 받아들이며 환경에 적응했고, 때로는 기술이 몰고 온 변화를 주도함으로써 문명을 전진시켰다. 이제 우리는 기술이 인간의 능력을 대체하는 단계를 넘어, 인간과 나란히 협력하며 새로운 사회구조를 만들어가는 전환의 시기에 서 있다.</p>
         <h3 class="orig-sub">생존을 위한 도구의 시대</h3>
         <p>인간이 불을 사용하고 간단한 석기를 제작하던 시절, 기술의 목적은 단 하나, 바로 생존이었다. 날카롭게 쪼아 만든 돌창으로 짐승을 사냥해 가족과 함께 불가에 둘러앉아 고기를 나눠 먹었다. 또한 어둠 속에서 맹수에 떨던 밤도 불빛이 있으면 훨씬 덜 두려웠다. 농경 기술은 정착 생활을 가능하게 했고, 잉여 생산물은 교환 제도와 사회 조직의 발달을 촉진했다. 이 시기에 기술은 단순히 삶을 편리하게 하는 수준을 넘어서, 생존 확률을 획기적으로 높이는 필수 조건이었다.</p>
@@ -342,7 +244,14 @@
         <p>역사가 보여준다. 기술은 그 자체로 선도 악도 아니며, 인간이 어떻게 활용하느냐에 따라 완전히 다른 결과를 낳는다. AI 시대를 살아가는 우리는 기술의 기능뿐 아니라 그 사용 목적과 방식에 대한 깊은 성찰이 필요하다. 기술이 인간을 대체하는 세상이 아니라, 인간과 기술이 상호 보완하면서 더 나은 사회를 만드는 세상을 선택해야 한다. 이러한 선택의 책임은 결국 우리 모두에게 있다.</p>
                 <div class="orig-bio"><span class="ob-kicker">약력</span><strong>최형일 숭실대학교 명예교수</strong>(전) 숭실대 IT대학 학장<br>(전) 숭실대 정보과학 대학원 원장<br>(전) 컴퓨터사용자협회 고문</div>
               </div>
-              <p class="orig-foot">원문 본문은 데일리안 게재문을 그대로 옮겼으며, 맞춤법과 표기도 원문을 따랐습니다. 광고와 관련 기사는 싣지 않았습니다.</p>
+            <p class="orig-foot">원문 본문은 데일리안 게재문을 그대로 옮겼으며, 맞춤법과 표기도 원문을 따랐습니다. 광고와 관련 기사는 싣지 않았습니다.</p>
+          </article>
+
+          <section class="oped-src" id="src" aria-labelledby="srcTitle">
+            <h2 class="oped-label" id="srcTitle">원문·저작권 안내</h2>
+            <div class="src-box">
+              <p><strong>원문</strong> · 최형일(숭실대학교 명예교수), 「[기고] 기술 발전과 인간의 삶 변천사 – 생존에서 협력, 그리고 책임으로」, 데일리안, 2025-08-23 10:53. <a href="https://www.dailian.co.kr/news/view/1539368/" target="_blank" rel="noopener noreferrer">https://www.dailian.co.kr/news/view/1539368/</a></p>
+              <p>이 칼럼은 최형일 숭실대학교 명예교수의 동의를 받아 데일리안 게재 원문을 그대로 싣습니다. 원문의 저작권은 저자와 데일리안에 있습니다.</p>
             </div>
           </section>
 
@@ -360,7 +269,7 @@
                 <li>(전) 컴퓨터사용자협회 고문</li>
               </ul>
               <p class="author-bio">최형일 교수는 한국미디어정보문화연구소 고문이자 숭실대학교 명예교수입니다. 숭실대 IT대학 학장과 정보과학대학원 원장을 지내고 컴퓨터사용자협회 고문으로 활동했습니다. 컴퓨터비전과 인공지능을 연구·교육해 온 자리에서 언론 기고로 에이전트 AI의 국가 전략과 AI 시대의 리더십, 기술과 인간의 삶을 차분히 짚어 왔습니다.</p>
-              <p class="author-bio">「최형일 교수의 AI칼럼」은 그 기고문의 핵심 논지를 AI·미디어·문화·마케팅의 네 축으로 다시 읽고, 우리 현장이 오늘 던져야 할 질문으로 옮기는 기명 칼럼입니다. 교수님의 동의를 받아 요약·해설과 함께 원문 전문을 싣습니다.</p>
+              <p class="author-bio">「최형일 교수의 AI칼럼」은 최형일 교수가 언론에 기고한 글을 교수님의 동의를 받아 원문 그대로 싣는 기명 칼럼입니다.</p>
             </div>
           </aside>
 
@@ -370,7 +279,7 @@
               <span class="next-num" aria-hidden="true">01</span>
               <span>
                 <span class="next-title">‘답변하는 조수’에서 ‘행동하는 동료’로 — 에이전트 AI 시대, 조직이 먼저 점검할 네 가지</span>
-                <span class="next-meta">아이뉴스24 · 2026-10-06 · 1호 해설과 원문 전문</span>
+                <span class="next-meta">아이뉴스24 · 2026-10-06 · 원문 전문</span>
               </span>
               <span class="next-go">1호 읽기 <span aria-hidden="true">→</span></span>
             </a>
@@ -379,7 +288,7 @@
               <span class="next-num" aria-hidden="true">03</span>
               <span>
                 <span class="next-title">AI 시대의 리더십 — 기술 너머 사람을 보다</span>
-                <span class="next-meta">아이뉴스24 · 2025-05-07 · 3호 해설과 원문 전문</span>
+                <span class="next-meta">아이뉴스24 · 2025-05-07 · 원문 전문</span>
               </span>
               <span class="next-go">3호 읽기 <span aria-hidden="true">→</span></span>
             </a>

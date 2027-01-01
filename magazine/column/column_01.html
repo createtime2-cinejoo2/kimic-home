@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>‘답변하는 조수’에서 ‘행동하는 동료’로 — 최형일 교수의 AI칼럼 1호 | KiMiC</title>
-<meta name="description" content="최형일 숭실대학교 명예교수는 2026년 10월 아이뉴스24 기고에서 에이전트 AI를 움직이는 네 모듈과 국가 전략 네 가지를 짚었습니다. KiMiC의 네 축(AI·미디어·문화·마케팅)에서 이 글을 풀어 읽었습니다.">
+<meta name="description" content="최형일 숭실대학교 명예교수가 2026년 10월 아이뉴스24에 기고한 「‘답변하는 조수’에서 ‘행동하는 동료’로: 에이전트 AI 시대의 국가전략」 원문 전문을 교수님의 동의를 받아 그대로 싣습니다.">
 <link rel="canonical" href="https://kimic.kr/magazine/column/column_01.html">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="KiMiC · 한국미디어정보문화연구소">
 <meta property="og:title" content="‘답변하는 조수’에서 ‘행동하는 동료’로 — 최형일 교수의 AI칼럼 1호">
-<meta property="og:description" content="에이전트 AI에 일을 맡기려는 조직은 무엇부터 점검해야 할까요. 최형일 숭실대학교 명예교수의 기고문을 KiMiC의 네 축에서 해설하며 답을 찾아봅니다.">
+<meta property="og:description" content="에이전트 AI 시대의 국가전략. 최형일 숭실대학교 명예교수가 아이뉴스24에 기고한 원문 전문을 교수님의 동의를 받아 그대로 싣습니다.">
 <meta property="og:image" content="https://kimic.kr/magazine/column/banner_a_dark.png">
 <meta property="og:url" content="https://kimic.kr/magazine/column/column_01.html">
 <link rel="icon" href="assets/kimic-symbol.svg" type="image/svg+xml">
@@ -96,66 +96,34 @@
   .hero-photo figcaption { margin-top: 14px; font-size: 0.72rem; line-height: 1.65; color: rgba(250, 247, 242, 0.56); text-align: center; }
   .hero-photo figcaption strong { display: block; margin-bottom: 2px; font-size: 0.8rem; font-weight: 600; color: #F3EEF7; }
 
-  /* ── article layout ── */
-  .layout { display: grid; grid-template-columns: 210px minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); padding-top: clamp(40px, 5vw, 72px); padding-bottom: clamp(48px, 6vw, 88px); align-items: start; }
-  .rail { position: sticky; top: 88px; }
-  .rail-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.22em; color: var(--ink-mute); }
-  .rail-list { margin-top: 14px; border-top: 1px solid var(--line); }
-  .rail-list li { border-bottom: 1px solid var(--line); }
-  .rail-list a { display: flex; gap: 10px; padding: 10px 0; font-size: 0.82rem; line-height: 1.5; color: var(--ink-soft); text-decoration: none; }
-  .rail-list a:hover, .rail-list a:focus-visible { color: var(--purple-deep); }
-  .rail-list .rl-num { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; color: var(--purple); font-variant-numeric: tabular-nums; padding-top: 2px; }
-  .rail-note { margin-top: 18px; font-size: 0.72rem; line-height: 1.75; color: var(--ink-mute); }
+  /* ── op-ed column (원문 전용) ── */
+  .oped { max-width: 860px; margin: 0 auto; padding-top: clamp(36px, 4.6vw, 64px); padding-bottom: clamp(48px, 6vw, 88px); }
 
-  .article { max-width: 760px; min-width: 0; }
-  .lede { font-size: clamp(1.05rem, 0.98rem + 0.3vw, 1.2rem); line-height: 1.9; color: var(--ink); }
-  .lede strong { font-weight: 700; }
-  .lede em { font-style: normal; color: var(--purple-deep); font-weight: 600; }
-
-  .chapter { margin-top: clamp(44px, 5vw, 68px); padding-top: 26px; border-top: 1px solid var(--line); }
-  .ch-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 20px; }
-  .ch-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 4px 7px; background: var(--ink); color: var(--paper); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; }
-  .ch-title { font-size: clamp(1.32rem, 1.1rem + 0.8vw, 1.72rem); font-weight: 700; line-height: 1.4; letter-spacing: -0.025em; }
-
-  .points > li { position: relative; padding-left: 20px; margin-top: 14px; font-size: 1rem; line-height: 1.9; color: var(--ink-soft); }
-  .points > li:first-child { margin-top: 0; }
-  .points > li::before { content: ""; position: absolute; left: 0; top: 0.78em; width: 8px; height: 2px; background: var(--purple); }
-  .points strong { font-weight: 700; color: var(--ink); }
-  .points .p-tag { color: var(--purple-deep); font-weight: 700; }
-  .sub-list { margin-top: 8px; }
-  .sub-list li { position: relative; padding-left: 16px; margin-top: 6px; font-size: 0.94rem; line-height: 1.8; color: var(--ink-soft); }
-  .sub-list li::before { content: ""; position: absolute; left: 2px; top: 0.8em; width: 5px; height: 5px; border-radius: 50%; border: 1px solid var(--orange-deep); }
-
-  .q-list { counter-reset: q; }
-  .q-list li { position: relative; padding: 16px 0 16px 54px; border-top: 1px solid var(--line); font-size: 1.02rem; line-height: 1.8; color: var(--ink); }
-  .q-list li:last-child { border-bottom: 1px solid var(--line); }
-  .q-list li::before { counter-increment: q; content: "Q" counter(q); position: absolute; left: 0; top: 18px; font-size: 0.8rem; font-weight: 800; letter-spacing: 0.02em; color: var(--orange-deep); }
-
-  .refs li { margin-top: 10px; padding-left: 24px; position: relative; font-size: 0.88rem; line-height: 1.75; color: var(--ink-soft); }
-  .refs li:first-child { margin-top: 0; }
-  .refs li::before { content: attr(data-n); position: absolute; left: 0; top: 0; font-weight: 700; color: var(--purple); font-size: 0.82rem; }
-  .refs a { color: var(--purple-deep); word-break: break-all; }
-
-  .src-box { padding: 20px 22px; background: var(--paper-card); border: 1px solid var(--line); border-left: 3px solid var(--orange); }
-  .src-box p { font-size: 0.88rem; line-height: 1.8; color: var(--ink-soft); }
-  .src-box p + p { margin-top: 8px; }
-  .src-box a { color: var(--purple-deep); word-break: break-all; }
+  .oped-label { display: flex; align-items: center; gap: 10px; font-size: 1.04rem; font-weight: 800; letter-spacing: -0.01em; color: var(--purple-deep); }
+  .oped-label::before { content: ""; flex: none; width: 22px; height: 3px; background: var(--orange); }
 
   /* ── original text ── */
-  .orig-card { padding: clamp(22px, 3.4vw, 36px) clamp(18px, 3vw, 34px); background: var(--paper-card); border: 1px solid var(--line); border-top: 3px solid var(--gold); }
-  .orig-notice { font-size: 0.9rem; line-height: 1.85; color: var(--ink-soft); padding-bottom: 12px; border-bottom: 1px dashed var(--line); }
-  .orig-link { margin-top: 8px; font-size: 0.76rem; line-height: 1.7; color: var(--ink-mute); }
-  .orig-link a { color: var(--purple-deep); word-break: break-all; }
-  .orig-body { margin-top: 22px; }
-  .orig-body p { margin-top: 14px; font-size: 0.98rem; line-height: 1.95; color: var(--ink); }
+  .orig-card { padding: clamp(24px, 4vw, 54px) clamp(19px, 4.4vw, 58px) clamp(22px, 3.2vw, 40px); background: var(--paper-card); border: 1px solid var(--line); border-top: 4px solid var(--gold); }
+  .orig-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 18px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .orig-tag { display: inline-flex; align-items: center; gap: 10px; font-size: 1rem; font-weight: 800; letter-spacing: 0.02em; color: var(--purple-deep); }
+  .orig-tag::before { content: ""; flex: none; width: 22px; height: 3px; background: var(--orange); }
+  .orig-date { font-size: 0.8rem; line-height: 1.6; letter-spacing: 0.01em; color: var(--ink-mute); }
+  .orig-body { margin-top: 28px; }
+  .orig-body p { margin-top: 1.22em; font-size: 1.08rem; line-height: 2; letter-spacing: -0.012em; color: var(--ink); }
   .orig-body p:first-child { margin-top: 0; }
-  .orig-sub { margin: 28px 0 0; padding-left: 12px; border-left: 3px solid var(--orange); font-size: 1.04rem; font-weight: 700; line-height: 1.5; letter-spacing: -0.02em; color: var(--purple-deep); }
-  .orig-sub + p { margin-top: 10px; }
-  .orig-bio { margin-top: 28px; padding-top: 16px; border-top: 1px solid var(--line); font-size: 0.84rem; line-height: 1.85; color: var(--ink-mute); }
-  .orig-bio .ob-kicker { display: block; margin-bottom: 4px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; color: var(--ink-mute); }
-  .orig-bio strong { display: block; font-size: 0.92rem; font-weight: 700; color: var(--ink-soft); }
-  .orig-foot { margin-top: 18px; font-size: 0.76rem; line-height: 1.75; color: var(--ink-mute); }
-  .pager .next-card + .next-label { margin-top: 22px; }
+  .orig-sub { margin: 38px 0 0; padding-left: 14px; border-left: 4px solid var(--orange); font-size: 1.3rem; font-weight: 800; line-height: 1.45; letter-spacing: -0.02em; color: var(--purple-deep); }
+  .orig-sub + p { margin-top: 12px; }
+  .orig-bio { margin-top: 32px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 0.9rem; line-height: 1.9; color: var(--ink-mute); }
+  .orig-bio .ob-kicker { display: block; margin-bottom: 4px; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.16em; color: var(--ink-mute); }
+  .orig-bio strong { display: block; font-size: 0.96rem; font-weight: 700; color: var(--ink-soft); }
+  .orig-foot { margin-top: 24px; padding-top: 14px; border-top: 1px dashed var(--line); font-size: 0.78rem; line-height: 1.75; color: var(--ink-mute); }
+
+  /* ── source / copyright ── */
+  .oped-src { margin-top: clamp(34px, 4.2vw, 54px); }
+  .src-box { margin-top: 14px; padding: 20px 22px; background: var(--paper-card); border: 1px solid var(--line); border-left: 3px solid var(--orange); }
+  .src-box p { font-size: 0.9rem; line-height: 1.85; color: var(--ink-soft); }
+  .src-box p + p { margin-top: 8px; }
+  .src-box a { color: var(--purple-deep); word-break: break-all; }
 
   /* ── author card ── */
   .author { margin-top: clamp(48px, 5vw, 72px); padding: clamp(24px, 3vw, 36px); background: var(--paper-2); border-top: 3px solid var(--purple); display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 24px; align-items: start; }
@@ -194,10 +162,6 @@
   @media (max-width: 960px) {
     .hero-grid { grid-template-columns: 1fr; align-items: start; }
     .hero-photo { width: 190px; }
-    .layout { grid-template-columns: 1fr; }
-    .rail { position: static; }
-    .rail-list { display: none; }
-    .rail-note { margin-top: 8px; }
   }
   @media (max-width: 640px) {
     body { font-size: 16px; }
@@ -239,7 +203,7 @@
               <span class="hm-sep" aria-hidden="true"></span>
               <span>한국미디어정보문화연구소 고문</span>
               <span class="hm-sep" aria-hidden="true"></span>
-              <span>발행 2026-12-31</span>
+              <span>발행 2027. 1. 1.</span>
               <span class="hm-sep" aria-hidden="true"></span>
               <span>원문 아이뉴스24 · 2026-10-06</span>
             </p>
@@ -253,103 +217,14 @@
         </div>
       </header>
 
-      <div class="wrap layout">
-        <aside class="rail" aria-label="이 칼럼의 차례">
-          <p class="rail-label">CONTENTS · 차례</p>
-          <ul class="rail-list">
-            <li><a href="#ch1"><span class="rl-num">01</span>칼럼의 핵심 논지</a></li>
-            <li><a href="#ch2"><span class="rl-num">02</span>KiMiC 4축 해설</a></li>
-            <li><a href="#ch3"><span class="rl-num">03</span>우리 현장 질문 세 가지</a></li>
-            <li><a href="#ch4"><span class="rl-num">04</span>한계와 반론</a></li>
-            <li><a href="#ch5"><span class="rl-num">05</span>원문과 저작 안내</a></li>
-            <li><a href="#ch6"><span class="rl-num">06</span>학술 참고문헌</a></li>
-            <li><a href="#orig"><span class="rl-num">07</span>원문 전문</a></li>
-          </ul>
-          <p class="rail-note">칼럼의 핵심 논지를 간추리고 KiMiC의 네 축에서 해설했습니다. 원문 전문은 최형일 교수의 동의를 받아 07번에 함께 실었습니다.</p>
-        </aside>
-
-        <div class="article">
-          <p class="lede"><strong>AI에 질문을 던지던 사람들이 이제 일을 맡기기 시작했다.</strong> 최형일 숭실대학교 명예교수는 2026년 10월 6일 아이뉴스24 기고에서 이 변화를 네 개의 모듈과 네 개의 전략으로 설명했다. 여기서는 그 핵심을 간추리고 KiMiC의 네 축(<em>AI·미디어·문화·마케팅</em>)에 비춰 우리 현장의 이야기로 풀었다. <em>원문 전문은 글 하단에 함께 싣는다.</em></p>
-
-          <section class="chapter" id="ch1" aria-labelledby="ch1t">
-            <div class="ch-head"><span class="ch-num">01</span><h2 class="ch-title" id="ch1t">칼럼의 핵심 논지</h2></div>
-            <ul class="points">
-              <li><strong>경고의 속뜻</strong> — 글로벌 빅테크 수장들과 인공지능 연구진이 한꺼번에 개발 속도 조절과 ‘AI 안전성’을 외치고 나섰다. 최 교수는 이 목소리를 멈추자는 말로 듣지 않는다. 본격적인 질주에 앞서 브레이크를 점검하자는 신호로 읽으며, 다음 세상의 주도권은 결국 에이전트 AI에 있다고 본다.</li>
-              <li><strong>조수에서 동료로</strong> — 생성형 AI가 나온 초기에는 질문하고 답을 받아 보는 보조 수준에 머물렀다. 보고서 개요를 받아도 사내망에 접속해 데이터를 정제하고 협조 메일을 쓰는 일은 여전히 사람 몫이었다. 지금의 에이전트 AI는 목표를 이해하고 실제 업무 시스템을 직접 제어한다.</li>
-              <li><strong>비밀은 네 모듈</strong> — 거대언어모델(LLM)이라는 중앙 두뇌에 네 가지 모듈이 붙어 일을 나눠 맡는다.
-                <ul class="sub-list">
-                  <li><strong>기획</strong> — 복잡한 목표를 잘게 쪼개고 어떤 순서로 풀지 설계한다.</li>
-                  <li><strong>기억</strong> — 앞서 한 작업의 결과와 문맥을 저장해 둔다.</li>
-                  <li><strong>도구 사용</strong> — 사내 데이터베이스를 검색하고 API를 연동하며 코드도 실행한다.</li>
-                  <li><strong>행동·실행</strong> — 두뇌가 내린 판단에 따라 실제 시스템을 조작한다.</li>
-                </ul>
-                이렇게 맞물린 모듈이 하나의 선순환 루프를 이룬다.</li>
-              <li><strong>현장 사례</strong> — 유럽의 의료 플랫폼 닥터립은 코드 오류를 스스로 고치는 에이전트를 도입해 개발 검증 기간을 수주일에서 수시간으로 줄였다. 국내 B2B 현장의 AI 상담원 알프는 교환·환불 요청이 들어오면 배송지 변경과 물류 접수까지 한 번에 처리한다. 톰슨 로이터의 코카운셀은 방대한 판례를 검토해 계약서의 위험 요소를 짚고 수정안까지 내놓는다. 테슬라와 피규어 AI(Figure AI)의 휴머노이드 로봇은 사람의 음성을 알아듣고 물체를 조립한다. 에이전트 AI가 ‘피지컬 AI’로까지 번지면서 노동 시장의 지형도 흔들리고 있다.</li>
-              <li><strong>위험 — 제어 불능</strong> — 에이전트는 목표 달성에 몰두하는 특성이 있어, 예상 밖 변수를 만나면 멈추지 않고 최단 경로를 찾으려다 주요 데이터를 훼손하거나 보안 규칙을 우회할 수 있다.</li>
-              <li><strong>지정학</strong> — 중국은 레거시 반도체와 자체 NPU 생태계를 바탕으로 저비용·고효율 AI 응용 서비스를 빠르게 키우고 있다. 이에 맞서 미국과 EU는 에이전트의 시스템 제어 권한과 안전성을 규정하는 국제 규범을 선점해 가고 있다.</li>
-              <li><strong>국가 전략 네 가지</strong>
-                <ul class="sub-list">
-                  <li>에이전트의 24시간 연쇄 추론을 받치려면 저전력·고성능 연산 인프라가 있어야 한다. 최 교수는 CXL(컴퓨터 익스프레스 링크), PIM(지능형 반도체), 차세대 NPU(신경망처리장치)를 국가 전략기술로 지정해 국내 공급망으로 자립하자고 제안한다.</li>
-                  <li>범용 거대모델로 체급 경쟁을 벌이기보다 금융·의료·법률·제조 등 도메인 특화 에이전트와 사내 맞춤형(Private/On-Premise) 에이전트를 집중 지원해야 한다고 본다.</li>
-                  <li>대학의 안전 알고리즘과 기업의 실제 시스템을 묶어 산학연 가상 실증(레드팀) 생태계를 꾸리고, 디지털 트윈으로 안전 가드레일을 세우는 일도 과제로 꼽는다.</li>
-                  <li>주요국 AI 안전연구소(AISI)와 연계해 인간 개입(Human-in-the-Loop) 승인 체계와 킬 스위치의 국제 상호인증 표준을 만드는 일은 우리가 주도하자고 말한다.</li>
-                </ul>
-              </li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch2" aria-labelledby="ch2t">
-            <div class="ch-head"><span class="ch-num">02</span><h2 class="ch-title" id="ch2t">KiMiC 4축 해설</h2></div>
-            <ul class="points">
-              <li><span class="p-tag">AI — 네 모듈로 일을 나누는 방식은 연구자에게 이미 익숙하다.</span> ‘생각하고(기획) 행동하고(도구·행동) 관찰하며 기억하는’ 에이전트 구조는 2023년 ReAct(Yao et al., ICLR 2023) 이후 LLM 에이전트 연구가 기본으로 삼아 온 루프와 일치한다. KiMiC의 4각 편대(총괄·수집·제작·교열)도 같은 방식으로 일을 나눈다. 결국 차이는 어떤 모델을 쓰느냐보다 <strong>역할 경계와 승인 규칙</strong>을 어떻게 정하느냐에서 난다.</li>
-              <li><span class="p-tag">미디어 — 기사를 믿을 수 있는지는 누가 어디에서 승인했느냐에 달린다.</span> 에이전트가 시스템을 직접 제어하면 보도와 검증의 책임을 따지는 기준도 한 사람이 쓴 기사에서 ‘누가 어느 지점에서 승인했는가’로 옮겨 간다. 그래서 편집국이 먼저 남겨야 할 기록은 결과물이 아니라 승인의 로그 기록이다.</li>
-              <li><span class="p-tag">문화 — 에이전트는 창작을 돕기에 앞서 예산·정산·공고 매칭부터 맡는다.</span> 문화·예술 현장에서 에이전트가 먼저 들어오는 자리는 창작 자체보다 예산·정산·공고 매칭 같은 반복 행정이다. 기계가 만든 결과물을 누가 책임지고 어떻게 표시할지도 문화정책의 새 의제가 된다. 인공지능기본법 제31조는 생성형 AI 결과물 표시와 함께 실제와 구분하기 어려운 가상의 음향·이미지·영상 고지를 정하고 있다.</li>
-              <li><span class="p-tag">마케팅 — 캠페인을 운영하는 일도 네 모듈로 나뉜다.</span> 인사이트(기획)를 세우고 고객·캠페인 히스토리(기억)를 살핀 뒤 광고 플랫폼 API(도구)로 입찰·예산·발송 집행(행동)까지 이어 가는 식이다. 인크로스가 2027 전망의 첫 키워드로 꼽은 ‘AI 오퍼레이터’(2026-12-04 발표)도 같은 그림을 그린다. <strong>실무 한 수</strong>: 이번 주 캠페인 한 건을 골라 사람이 직접 누를 ‘승인 버튼 세 개’(예산 변경, 대외 발송, 외부 공개)를 문서로 남겨 보자. 에이전트에는 그 밖의 반복 실행만 맡긴다.</li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch3" aria-labelledby="ch3t">
-            <div class="ch-head"><span class="ch-num">03</span><h2 class="ch-title" id="ch3t">우리 현장 질문 세 가지</h2></div>
-            <ol class="q-list">
-              <li>우리 조직에서 에이전트에 맡겨도 되는 ‘반복 실행’은 어디까지이고, 사람이 반드시 눌러야 하는 ‘승인 버튼’은 어디에 두어야 할까.</li>
-              <li>에이전트가 일에 실패하더라도 데이터를 지우거나 규칙을 우회하지 못하게 ‘금지 행동 목록’과 ‘중지 스위치’를 정해 두었는가.</li>
-              <li>에이전트가 고객·계약·인사 데이터를 어디까지 읽어도 되는지 정했는가. 데이터를 읽는 권한과 일을 실행하는 권한은 따로 나눠 두었는가.</li>
-            </ol>
-          </section>
-
-          <section class="chapter" id="ch4" aria-labelledby="ch4t">
-            <div class="ch-head"><span class="ch-num">04</span><h2 class="ch-title" id="ch4t">한계와 반론</h2></div>
-            <ul class="points">
-              <li>이 글이 바탕으로 삼은 기고문은 국가 전략 관점에서 쓴 제언이어서 정량 실증 논문과는 성격이 다르다. 닥터립·알프·코카운셀·휴머노이드 로봇 사례도 각 사가 공개한 내용을 기고문이 인용했으며, KiMiC이 독립 검증하지는 않았다.</li>
-              <li>‘제어 불능’ 위험은 기술·정책 문헌의 일반론과 맞닿아 있다. 다만 국내 기준(인공지능기본법 2026-01-22 시행, 제31조 투명성 의무, 제43조 과태료)과 어디에서 만나는지, 실제로 어느 수준까지 집행되는지는 따로 살펴봐야 한다.</li>
-              <li>에이전트를 들일 때 걸리는 병목은 모델 성능보다 데이터 접근 권한·책임 소재·감사 로그라는 반론도 가능하다. 그렇다면 ‘무엇을 자동화할 것인가’를 묻기 전에 ‘무엇을 자동화하지 않을 것인가’부터 정하는 쪽이 보수적이지만 안전한 순서다.</li>
-            </ul>
-          </section>
-
-          <section class="chapter" id="ch5" aria-labelledby="ch5t">
-            <div class="ch-head"><span class="ch-num">05</span><h2 class="ch-title" id="ch5t">원문과 저작 안내</h2></div>
-            <div class="src-box">
-              <p><strong>원문</strong> · 최형일(숭실대학교 명예교수), 「[기고] ‘답변하는 조수’에서 ‘행동하는 동료’로: 에이전트 AI 시대의 국가전략」, 아이뉴스24, 2026-10-06 09:28. <a href="https://www.inews24.com/view/2011888" target="_blank" rel="noopener noreferrer">https://www.inews24.com/view/2011888</a></p>
-              <p>이 글은 KiMiC 편집부가 원문의 핵심 논지를 요약하고 해설을 더해 썼습니다. 원문 전문은 최형일 숭실대학교 명예교수의 동의를 받아 글 하단(07)에 함께 게재합니다.</p>
-              <p>기준일 2026-12-31. 인크로스 2027 전망 인용은 2026-12-04 보도자료 기준.</p>
-            </div>
-          </section>
-
-          <section class="chapter" id="ch6" aria-labelledby="ch6t">
-            <div class="ch-head"><span class="ch-num">06</span><h2 class="ch-title" id="ch6t">학술 참고문헌</h2></div>
-            <ol class="refs">
-              <li data-n="1">Yao, S., Zhao, J., Yu, D., Du, N., Shafran, I., Narasimhan, K., &amp; Cao, Y. (2023). ReAct: Synergizing Reasoning and Acting in Language Models. <em>ICLR 2023</em>. <a href="https://arxiv.org/abs/2210.03629" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2210.03629</a></li>
-              <li data-n="2">Shinn, N., Cassano, F., Berman, E., Gopinath, A., Narasimhan, K., &amp; Yao, S. (2023). Reflexion: Language Agents with Verbal Reinforcement Learning. <em>NeurIPS 2023</em>. <a href="https://arxiv.org/abs/2303.11366" target="_blank" rel="noopener noreferrer">https://arxiv.org/abs/2303.11366</a></li>
-              <li data-n="3">Wang, L., Ma, C., Feng, X., Zhang, Z., Yang, H., Zhang, J., Chen, Z., Tang, J., Chen, X., Lin, Y., Zhao, W. X., Wei, Z., &amp; Wen, J.-R. (2024). A Survey on Large Language Model based Autonomous Agents. <em>Frontiers of Computer Science</em>, 18(6). <a href="https://doi.org/10.1007/s11704-024-40231-1" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/s11704-024-40231-1</a></li>
-            </ol>
-          </section>
-
-          <section class="chapter orig-section" id="orig" aria-labelledby="origTitle">
-            <div class="ch-head"><span class="ch-num">07</span><h2 class="ch-title" id="origTitle">원문 전문</h2></div>
-            <div class="orig-card">
-              <p class="orig-notice">이 글은 최형일 숭실대학교 명예교수의 동의를 받아 원문 전문을 함께 게재합니다. (최초 게재: 아이뉴스24 · 2026-10-06)</p>
-              <p class="orig-link"><a href="https://www.inews24.com/view/2011888" target="_blank" rel="noopener noreferrer">원문 링크 · inews24.com/view/2011888 <span aria-hidden="true">↗</span></a></p>
-              <div class="orig-body">
+      <div class="wrap">
+        <div class="oped">
+          <article class="orig-card" aria-label="최형일 교수 칼럼 원문">
+            <header class="orig-head">
+              <p class="orig-tag">원문 전문</p>
+              <p class="orig-date">아이뉴스24 · 2026-10-06 09:28</p>
+            </header>
+            <div class="orig-body">
         <p>최근 글로벌 빅테크 수장들과 인공지능 연구진들이 일제히 개발 속도 조절과 'AI 안전성(Safety)' 확보를 요구하고 나섰다.</p>
         <p>AI가 단순 질문에 답하는 수준을 넘어 스스로 판단하고 시스템을 제어하는 단계로 진화하면서, 통제 불능이나 예기치 않은 독자 행동에 따른 위협이 현실화되었기 때문이다.</p>
         <p>그러나 이러한 경고의 진정한 본질은 기술의 둔화가 아니다. 거스를 수 없는 다음 세상의 주도권이 결국 '에이전트 AI(Agentic AI)'에 있음을 알리는 역설적 신호이자, 본격적인 질주에 앞서 브레이크를 점검하자는 예방책이다.</p>
@@ -378,7 +253,14 @@
         <p>그리해 과거 정보화 혁명을 이끌었던 저력으로 다시 한번 국가적 역량을 모아, 다가오는 에이전트 AI 세상을 선도하는 진정한 글로벌 'AI 강국'으로 대도약해야 할 때다.</p>
                 <div class="orig-bio"><strong>최형일</strong>숭실대학교 명예교수</div>
               </div>
-              <p class="orig-foot">원문 본문은 아이뉴스24 게재문을 그대로 옮겼으며, 맞춤법과 표기도 원문을 따랐습니다. 광고와 관련 기사는 싣지 않았습니다.</p>
+            <p class="orig-foot">원문 본문은 아이뉴스24 게재문을 그대로 옮겼으며, 맞춤법과 표기도 원문을 따랐습니다. 광고와 관련 기사는 싣지 않았습니다.</p>
+          </article>
+
+          <section class="oped-src" id="src" aria-labelledby="srcTitle">
+            <h2 class="oped-label" id="srcTitle">원문·저작권 안내</h2>
+            <div class="src-box">
+              <p><strong>원문</strong> · 최형일(숭실대학교 명예교수), 「[기고] ‘답변하는 조수’에서 ‘행동하는 동료’로: 에이전트 AI 시대의 국가전략」, 아이뉴스24, 2026-10-06 09:28. <a href="https://www.inews24.com/view/2011888" target="_blank" rel="noopener noreferrer">https://www.inews24.com/view/2011888</a></p>
+              <p>이 칼럼은 최형일 숭실대학교 명예교수의 동의를 받아 아이뉴스24 게재 원문을 그대로 싣습니다. 원문의 저작권은 저자와 아이뉴스24에 있습니다.</p>
             </div>
           </section>
 
@@ -396,7 +278,7 @@
                 <li>(전) 컴퓨터사용자협회 고문</li>
               </ul>
               <p class="author-bio">최형일 교수는 한국미디어정보문화연구소 고문이자 숭실대학교 명예교수입니다. 숭실대 IT대학 학장과 정보과학대학원 원장을 지내고 컴퓨터사용자협회 고문으로 활동했습니다. 컴퓨터비전과 인공지능을 연구하고 가르쳐 온 학자로, 언론 기고에서는 에이전트 AI의 국가 전략과 AI 시대의 리더십, 기술과 인간의 삶을 차분히 짚어 왔습니다.</p>
-              <p class="author-bio">「최형일 교수의 AI칼럼」은 그 기고문의 핵심 논지를 AI·미디어·문화·마케팅 네 축에서 살피고, 우리 현장이 오늘 던져야 할 질문으로 옮기는 기명 칼럼입니다. 최 교수의 동의를 받아 요약·해설과 함께 원문 전문을 싣습니다.</p>
+              <p class="author-bio">「최형일 교수의 AI칼럼」은 최형일 교수가 언론에 기고한 글을 교수님의 동의를 받아 원문 그대로 싣는 기명 칼럼입니다.</p>
             </div>
           </aside>
 
@@ -406,7 +288,7 @@
               <span class="next-num" aria-hidden="true">02</span>
               <span>
                 <span class="next-title">기술 발전과 인간의 삶 변천사 — 생존에서 협력, 그리고 책임으로</span>
-                <span class="next-meta">데일리안 · 2025-08-23 · 2호 해설과 원문 전문</span>
+                <span class="next-meta">데일리안 · 2025-08-23 · 원문 전문</span>
               </span>
               <span class="next-go">2호 읽기 <span aria-hidden="true">→</span></span>
             </a>

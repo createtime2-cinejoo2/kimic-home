@@ -638,15 +638,6 @@ main .section {
   border-left: 3px solid var(--ax);
   border-radius: 12px;
   color: var(--ink);
-  text-decoration: none;
-  transition: background-color 0.22s var(--ease), border-color 0.22s var(--ease), transform 0.22s var(--ease);
-}
-
-.hx-axis:hover,
-.hx-axis:focus-visible {
-  background: #fff;
-  border-color: var(--ax);
-  transform: translateY(-1px);
 }
 
 .hx-axis-head {
