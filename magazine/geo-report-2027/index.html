@@ -186,7 +186,7 @@
   .ch-num { display: inline-flex; align-items: center; justify-content: center; min-width: 34px; padding: 4px 7px; background: var(--ink); color: var(--paper); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.06em; flex: none; }
   .ch-title { font-size: clamp(1.32rem, 1.1rem + 0.8vw, 1.7rem); font-weight: 700; line-height: 1.4; letter-spacing: -0.025em; }
   .sub-h { margin-top: 32px; font-size: clamp(1.08rem, 1rem + 0.4vw, 1.24rem); font-weight: 700; line-height: 1.5; letter-spacing: -0.02em; }
-  .sub-h .sh-n { color: var(--purple); font-size: 0.82em; margin-right: 6px; font-variant-numeric: tabular-nums; }
+  .sub-h .sh-n { color: var(--purple); font-size: 0.9em; font-weight: 800; margin-right: 6px; font-variant-numeric: tabular-nums; }
 
   .dot-list { margin: 14px 0 4px; display: grid; gap: 8px; }
   .dot-list li { position: relative; padding-left: 16px; font-size: 0.95rem; line-height: 1.82; color: var(--ink-soft); }
@@ -249,7 +249,7 @@
   .callout--warn { background: #FFF7EC; border-color: rgba(178, 95, 8, 0.28); border-left-color: var(--orange); }
   .callout--action { background: var(--purple-tint); border-color: var(--purple-soft); }
   .callout--green { background: var(--green-tint); border-color: var(--green-soft); border-left-color: var(--green); }
-  .callout-label { display: block; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; color: var(--purple-deep); margin-bottom: 6px; }
+  .callout-label { display: block; font-size: 1rem; font-weight: 800; line-height: 1.45; letter-spacing: 0.06em; color: var(--purple-deep); margin-bottom: 8px; }
   .callout--warn .callout-label { color: var(--orange-deep); }
   .callout--green .callout-label { color: var(--green); }
   .callout p { margin-top: 8px; font-size: 0.92rem; line-height: 1.82; }
@@ -266,7 +266,7 @@
   /* ── step cards ── */
   .steps { margin: 20px 0 8px; border-top: 2px solid var(--ink); }
   .step { display: grid; grid-template-columns: 62px minmax(0, 1fr); gap: 16px; padding: 20px 0 18px; border-bottom: 1px solid var(--line); }
-  .step-num { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; color: var(--purple-deep); }
+  .step-num { font-size: 0.95rem; font-weight: 800; letter-spacing: 0.06em; color: var(--purple-deep); }
   .step-num b { display: block; font-size: 1.7rem; font-weight: 800; line-height: 1; letter-spacing: -0.04em; margin-bottom: 4px; color: var(--purple); font-variant-numeric: tabular-nums; }
   .step-title { font-size: 1.08rem; font-weight: 700; line-height: 1.5; letter-spacing: -0.015em; }
   .step-body p { margin-top: 8px; font-size: 0.94rem; line-height: 1.82; }
@@ -277,7 +277,7 @@
   .ba-col { border: 1px solid var(--line); background: var(--paper-card); min-width: 0; }
   .ba-col--before { background: #EFEAE1; }
   .ba-col--after { border-left: 4px solid var(--purple); }
-  .ba-label { display: block; padding: 9px 14px; font-size: 0.66rem; font-weight: 700; letter-spacing: 0.18em; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
+  .ba-label { display: block; padding: 10px 14px; font-size: 0.92rem; font-weight: 800; line-height: 1.45; letter-spacing: 0.08em; border-bottom: 1px solid var(--line); color: var(--ink-mute); }
   .ba-col--after .ba-label { color: var(--purple-deep); background: var(--purple-tint); }
   .ba-inner { padding: 14px 16px 16px; }
   .ba-inner p { font-size: 0.86rem; line-height: 1.75; margin-top: 8px; }
@@ -309,10 +309,10 @@
   /* ── sentence rules ── */
   .rule { margin: 26px 0 6px; padding-top: 18px; border-top: 1px solid var(--line); }
   .rule-h { display: flex; align-items: baseline; gap: 10px; font-size: 1.08rem; font-weight: 700; line-height: 1.5; letter-spacing: -0.015em; }
-  .rule-h .r-n { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; color: var(--purple-deep); white-space: nowrap; }
+  .rule-h .r-n { font-size: 0.98rem; font-weight: 800; letter-spacing: 0.06em; color: var(--purple-deep); white-space: nowrap; }
   .rule-ex { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 12px 0 10px; }
   .ex { padding: 12px 14px; border: 1px solid var(--line); font-size: 0.9rem; line-height: 1.72; min-width: 0; }
-  .ex b { display: block; font-size: 0.62rem; font-weight: 700; letter-spacing: 0.16em; margin-bottom: 6px; }
+  .ex b { display: block; font-size: 0.84rem; font-weight: 800; letter-spacing: 0.08em; margin-bottom: 6px; }
   .ex--bad { background: #EFEAE1; color: var(--ink-soft); }
   .ex--bad b { color: var(--ink-mute); }
   .ex--good { background: var(--purple-tint); border-color: var(--purple-soft); border-left: 3px solid var(--purple); color: var(--ink); }
@@ -373,7 +373,7 @@
   /* ── v38 편집 보강: 장 리드 · 핵심 요약 박스 ── */
   .article p.ch-lede { margin-top: 0; font-size: clamp(1.04rem, 0.98rem + 0.28vw, 1.16rem); line-height: 1.82; font-weight: 500; color: var(--ink); }
   .summary { margin: 28px 0 8px; padding: 18px 20px 16px; background: var(--paper-card); border: 1px solid var(--line); border-top: 3px solid var(--ink); }
-  .summary-label { display: block; margin-bottom: 8px; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; color: var(--purple-deep); }
+  .summary-label { display: block; margin-bottom: 10px; font-size: 1rem; font-weight: 800; line-height: 1.45; letter-spacing: 0.06em; color: var(--purple-deep); }
   .summary ol { counter-reset: sm; display: grid; gap: 7px; }
   .summary li { counter-increment: sm; position: relative; padding-left: 28px; font-size: 0.93rem; line-height: 1.75; color: var(--ink-soft); }
   .summary li::before { content: counter(sm, decimal-leading-zero); position: absolute; left: 0; top: 0.3em; font-size: 0.66rem; font-weight: 700; color: var(--purple-deep); font-variant-numeric: tabular-nums; }
@@ -411,7 +411,7 @@
   .nr-band { border-top: 1px solid var(--line); background: var(--paper-2); }
   .nr-band-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 28px; padding: clamp(24px, 3vw, 36px) 0; }
   .nr-band-text { display: flex; flex-direction: column; gap: 5px; min-width: 0; }
-  .nr-band-label { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em; color: var(--purple-deep); }
+  .nr-band-label { font-size: 1rem; font-weight: 800; letter-spacing: 0.06em; color: var(--purple-deep); }
   .nr-band-title { font-size: clamp(1rem, 0.92rem + 0.5vw, 1.22rem); font-weight: 700; line-height: 1.45; letter-spacing: -0.02em; color: var(--ink); }
   .nr-band-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 
@@ -438,7 +438,7 @@
   .ig-card { margin: 26px 0 18px; border: 1px solid var(--line); background: var(--paper-card); }
   .ig-card img { width: 100%; height: auto; }
   .ig-card figcaption { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding: 10px 14px; border-top: 1px solid var(--line); font-size: 0.76rem; line-height: 1.6; color: var(--ink-mute); }
-  .ig-card figcaption b { font-weight: 700; letter-spacing: 0.08em; color: var(--purple-deep); }
+  .ig-card figcaption b { font-size: 1rem; font-weight: 800; letter-spacing: 0.06em; color: var(--purple-deep); }
   .ig-card figcaption a { color: var(--purple-deep); font-weight: 600; text-underline-offset: 2px; white-space: nowrap; }
 
   .ig-illus figcaption .illus-credit { margin-left: auto; font-size: 0.7rem; color: var(--ink-mute); }
@@ -490,6 +490,23 @@
     .dg-mobile li:last-child { border-left-color: var(--green); }
     .dg-mobile li strong { display: block; color: var(--ink); font-weight: 700; }
   }
+
+  /* ── v39.4: 들어가며(PREFACE) 도입 박스 ── */
+  .preface-wrap { padding-top: clamp(26px, 3.4vw, 46px); }
+  .preface { padding: clamp(24px, 2.8vw, 36px) clamp(20px, 3vw, 44px) clamp(22px, 2.6vw, 34px); background: linear-gradient(180deg, #FDF8EC 0%, #FAF3E3 100%); border: 1px solid rgba(217, 178, 95, 0.5); border-left: 4px solid var(--gold); box-shadow: 0 30px 50px -44px rgba(28, 22, 32, 0.5); }
+  .preface-label { display: flex; align-items: center; gap: 10px; font-size: 1.04rem; font-weight: 800; line-height: 1.45; letter-spacing: 0.12em; color: var(--purple-deep); }
+  .preface-label::before { content: ""; flex: none; width: 22px; height: 1px; background: var(--gold); }
+  .preface-label::after { content: ""; flex: 1; height: 1px; margin-left: 6px; background: rgba(217, 178, 95, 0.45); }
+  .preface-body { max-width: 46em; margin-top: 18px; }
+  .preface-body p { margin-top: 15px; font-size: clamp(0.97rem, 0.93rem + 0.22vw, 1.06rem); line-height: 1.95; color: var(--ink-soft); }
+  .preface-body p:first-child { margin-top: 0; }
+  .preface-body .pf-lead { font-size: 1.08em; font-weight: 700; color: var(--ink); letter-spacing: -0.01em; }
+  @media (max-width: 640px) {
+    .preface { padding: 22px 18px 22px 20px; }
+    .preface-label { letter-spacing: 0.16em; }
+    .preface-body { margin-top: 14px; }
+    .preface-body p { margin-top: 13px; line-height: 1.9; }
+  }
 </style>
 </head>
 <body id="top">
@@ -530,7 +547,7 @@
         <h1>이렇게 써야 AI가 반응한다?
           <span class="h1-sub">2027 최신 AI 검색 알고리즘 전격 분석<br>— AI가 읽고 인용하는 홈페이지의 네 관문</span>
         </h1>
-        <p class="hero-deck">AI 답변에 이름이 실리는 법(GEO·생성형 검색 최적화)과 답으로 뽑히는 법(AEO·답변 검색 최적화), AI 비서가 읽기 쉬운 정도(에이전트 가독성) — 기업·소상공인·공공기관이 내일 아침부터 바꿀 것. AI는 도서관 사서처럼 질문에 맞는 책을 찾아 펼쳐 놓고 답한다. 출입증 검사, 필요한 서가 확인, 제목 확인은 필수, 자세한 내용은 책 뒷면을 보세요 — 이 네 관문을 차례로 지나야 답변 문장 안에 우리 이름이 실린다.</p>
+        <p class="hero-deck">대학 수업 시간의 네이버 지식인조차 뜸해진 지금, 검색의 무게중심이 AI 답변으로 옮겨 가고 있다.<br>AI가 내 상호와 이름을 읽고 인용하게 만드는 네 관문(출입증 검사·필요한 서가 확인·제목 확인은 필수·자세한 내용은 책 뒷면을 보세요)을 차례로 짚는다.</p>
         <p class="hero-meta">
           <strong>한국미디어정보문화연구소(KiMiC)</strong>
           <span class="hm-sep" aria-hidden="true"></span>
@@ -553,6 +570,22 @@
     </div>
   </header>
 
+  <section class="wrap preface-wrap" aria-labelledby="preface-title">
+    <div class="preface">
+      <h2 class="preface-label" id="preface-title">PREFACE · 들어가며</h2>
+      <div class="preface-body">
+        <p><strong class="pf-lead">AI가 대세라고 한다.</strong><br>
+대학 수업 시간에서조차 그렇게 인기 있던 네이버 지식인도 더 이상 손길이 뜸해지고 있다.<br>
+이러한 현상은 갑자기 우리 일상에 들어와 버린 AI와 무관하지 않다.<br>
+이 여파는 단지 검색엔진에 국한되지 않는다. 그동안 업체와 제품을 알리기 위해 쏟아부었던 광고와 블로그, 인스타그램 등 SNS의 영향력도 예전 같지 않다.</p>
+        <p>이 모든 변화를 AI 때문이라고만 할 수는 없겠지만, 우리의 일상이 바뀌면서 사용하는 기술들이 달라진 건 결코 무관해 보이지 않는다.<br>
+그래서 AI로 변화하고 있는 홍보와 광고 시장에 대한 고민이 더욱 절실히 필요한 시점이다.</p>
+        <p>이번 연구를 통해 AI 환경에서 보다 효과적인 소통 방법을 함께 찾아보고자 한다.<br>
+그 출발점으로 AI 답변에 내 상호나 제품, 이름이 실리는 법(GEO·생성형 검색 최적화)과 답으로 뽑히는 법(AEO·답변 검색 최적화), 또 AI 비서가 읽기 쉬운 정도(에이전트 가독성)를 차례로 분석했다.</p>
+      </div>
+    </div>
+  </section>
+
   <div class="wrap banner-wrap">
     <figure class="hero-banner">
       <img src="assets/banner-geo-v39.png" width="1200" height="630" alt="이렇게 써야 AI가 반응한다? — 2027 최신 AI 검색 알고리즘 전격 분석, AI가 읽고 인용하는 홈페이지의 네 관문. KiMiC 연구보고 2027-01 대표 배너: 홍보책자 표지 캐릭터(하늘색 셔츠·사원증 목걸이)가 유리 출입구에서 출입증을 확인하고, 서가에서 책을 꺼내고, 책상에서 펼쳐 읽고, 책 뒷면을 노트북·지도와 대조하는 네 장면" fetchpriority="high" decoding="async">
@@ -563,7 +596,7 @@
     <aside class="callout callout--action" aria-label="쉬운 비유로 먼저 보기">
       <span class="callout-label">쉬운 비유로 먼저 보기 · 전파사집 둘째 아들 과외 전단지</span>
       <p>옛날 동네에서 과외 알바를 구할 때는 전봇대와 담벼락에 전단지를 붙였다. 지나가던 중국집 배달부도 보고, 미장원 아줌마도 보고 기억해 둔다. 나중에 &ldquo;이 동네 누가 과외를 잘해?&rdquo; 하고 물으면, 그 아줌마가 &ldquo;건너 사거리 전파사집 둘째 아들이 S대 다니는 실력파 대학생인데, 과외 학생 구한다고 전단지를 붙여 놨더라&rdquo; 하고 답한다.</p>
-      <p>AI 시대의 홈페이지도 같다. 전단지(홈페이지 본문)를 붙이되, <strong>대문 출입 안내 푯말(robots.txt)</strong>을 열어 두고, <strong>이력서 목록(sitemap.xml)</strong>을 직업소개소(검색 콘솔)에 내고, <strong>바깥 채널에 같은 이름·같은 숫자</strong>를 남겨야 동네 사람(AI)이 기억하고 추천한다. 옛날 <strong>#해시태그</strong> 대신, 질문에 그대로 답하는 숫자·표·문장이 진짜 떡밥이다. 자세한 이야기는 0장에서 풀어 본다.</p>
+      <p>AI 시대의 홈페이지도 같다. 전단지(홈페이지 본문)를 붙이되, <strong>대문 출입 안내 푯말(robots.txt)</strong>을 열어 두고, <strong>이력서 목록(sitemap.xml)</strong>을 직업소개소(검색 콘솔)에 내고, <strong>바깥 채널에 같은 이름·같은 숫자</strong>를 남겨야 동네 사람(AI)이 기억하고 추천한다. 옛날 <strong>#해시태그</strong> 대신, 질문에 그대로 답하는 숫자·표·문장이 진짜 떡밥이다. 자세한 이야기는 이어지는 ‘여는 장면’부터 차례로 풀어 본다.</p>
     </aside>
   </div>
 
@@ -650,7 +683,7 @@
         <p>아래 다섯 가운데 하나라도 걸린다면, 그 줄이 AI가 우리를 건너뛰는 자리다. 원인과 먼저 손볼 것을 함께 적었다.</p>
         <div class="table-wrap">
           <table class="data-table t-signals">
-            <caption>표 0. AI 검색에서 밀리는 다섯 가지 신호 — 원인과 처방 (1~10장 요약)</caption>
+            <caption>요약표. AI 검색에서 밀리는 다섯 가지 신호 — 원인과 처방 (1~10장 요약)</caption>
             <colgroup><col class="c-ev"><col class="c-why"><col class="c-fix"><col class="c-ref"></colgroup>
             <thead>
               <tr><th scope="col">이런 일이 벌어지면</th><th scope="col">원인은 이 관문</th><th scope="col">먼저 손볼 것</th><th scope="col">볼 곳</th></tr>
@@ -805,7 +838,7 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
 
         <div class="callout callout--action">
           <span class="callout-label">쉬운 비유 한 줄 정리 · 전단지가 사서의 책상에 오르기까지</span>
-          <p>0장의 전파사집 전단지 비유와 같은 이야기다. <strong>대문 출입 안내 푯말(robots.txt)</strong>을 열어 두고 → <strong>서가(검색 색인)</strong>에 책을 꽂고 → <strong>또렷한 본문과 표</strong>로 읽히게 적고 → <strong>바깥 채널에서도 같은 이름·같은 숫자</strong>로 말하게 하라. 이 넷이 2장의 네 관문이다. 첫째 출입증 검사, 둘째 필요한 서가 확인, 셋째 제목 확인은 필수, 넷째 자세한 내용은 책 뒷면을 보세요.</p>
+          <p>앞선 전파사집 전단지 비유와 같은 이야기다. <strong>대문 출입 안내 푯말(robots.txt)</strong>을 열어 두고 → <strong>서가(검색 색인)</strong>에 책을 꽂고 → <strong>또렷한 본문과 표</strong>로 읽히게 적고 → <strong>바깥 채널에서도 같은 이름·같은 숫자</strong>로 말하게 하라. 이 넷이 2장의 네 관문이다. 첫째 출입증 검사, 둘째 필요한 서가 확인, 셋째 제목 확인은 필수, 넷째 자세한 내용은 책 뒷면을 보세요.</p>
         </div>
 
         <figure class="diagram">
@@ -1708,7 +1741,7 @@ Base URL: https://kimic.kr/
               <tr><th scope="row">4</th><td>제목이 질문이고, 답이 첫 두세 문장에 있는가</td><td>페이지 제목과 첫 문단을 소리 내어 읽는다</td><td>질문형 소제목 + 첫 2~3문장 안의 답</td></tr>
               <tr><th scope="row">5</th><td>숫자에 단위·기간·출처가 붙었는가</td><td>본문의 모든 숫자에 밑줄을 그어 본다</td><td>&ldquo;42%(2026년 상반기, 자사 로그 기준)&rdquo;처럼 읽힘</td></tr>
               <tr><th scope="row">6</th><td>회사·매장 정보가 채널마다 같은가</td><td>홈페이지·지도·플레이스·SNS의 상호·주소·전화·시간·가격을 나란히 놓고 대조</td><td>불일치 0곳</td></tr>
-              <tr><th scope="row">7</th><td>AI에게 직접 물어 확인했는가</td><td>오늘은 질문 다섯 개(추천·비교·단점·가격·대안)로 시작한다. ChatGPT·Gemini·Claude·Perplexity와 네이버에 넣고, 언급 여부·내용 정확도·출처 링크를 표에 적는다. 매달 잴 때는 표 0의 &lsquo;대표 질문 30개&rsquo; 세트로 늘린다</td><td>한 달 뒤 같은 질문으로 다시 재서 전·후 비교</td></tr>
+              <tr><th scope="row">7</th><td>AI에게 직접 물어 확인했는가</td><td>오늘은 질문 다섯 개(추천·비교·단점·가격·대안)로 시작한다. ChatGPT·Gemini·Claude·Perplexity와 네이버에 넣고, 언급 여부·내용 정확도·출처 링크를 표에 적는다. 매달 잴 때는 요약표의 &lsquo;대표 질문 30개&rsquo; 세트로 늘린다</td><td>한 달 뒤 같은 질문으로 다시 재서 전·후 비교</td></tr>
             </tbody>
           </table>
         </div>
