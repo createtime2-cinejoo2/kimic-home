@@ -507,6 +507,26 @@
     .preface-body { margin-top: 14px; }
     .preface-body p { margin-top: 13px; line-height: 1.9; }
   }
+
+  /* ── v39.5: 맛집 취재 PD 비유 에디토리얼 박스 ── */
+  .easy-first { display: grid; gap: 16px; }
+  .pd-box { padding: clamp(20px, 2.6vw, 30px) clamp(18px, 2.6vw, 32px) clamp(18px, 2.2vw, 26px); background: var(--paper-card); border: 1px solid var(--purple-soft); border-top: 4px solid var(--purple); box-shadow: 0 28px 46px -42px rgba(28, 22, 32, 0.5); }
+  .pd-label { display: flex; align-items: center; gap: 10px; font-size: 1rem; font-weight: 800; line-height: 1.45; letter-spacing: 0.06em; color: var(--purple-deep); }
+  .pd-label::before { content: ""; flex: none; width: 20px; height: 2px; background: var(--purple); }
+  .pd-story { max-width: 46em; margin-top: 14px; }
+  .pd-story p { font-size: 1rem; line-height: 1.9; color: var(--ink-soft); }
+  .pd-story p + p { margin-top: 10px; }
+  .pd-story strong { color: var(--ink); font-weight: 700; }
+  .pd-cards { list-style: none; margin: 18px 0 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+  .pd-cards li { position: relative; padding: 16px 16px 15px; background: var(--paper); border: 1px solid var(--line); border-top: 3px solid var(--purple); }
+  .pd-num { display: inline-flex; align-items: center; justify-content: center; width: 26px; height: 26px; margin-bottom: 9px; background: var(--purple); color: #fff; font-size: 0.84rem; font-weight: 800; line-height: 1; font-variant-numeric: tabular-nums; }
+  .pd-cards h3 { margin: 0 0 7px; font-size: 1.02rem; font-weight: 800; line-height: 1.45; letter-spacing: -0.015em; color: var(--ink); }
+  .pd-cards p { margin: 0; font-size: 0.92rem; line-height: 1.8; color: var(--ink-soft); }
+  .pd-close { margin-top: 16px; padding-top: 14px; border-top: 1px dashed var(--purple-soft); font-size: 1.04rem; font-weight: 800; line-height: 1.6; letter-spacing: -0.01em; color: var(--purple-deep); }
+  @media (max-width: 860px) {
+    .pd-cards { grid-template-columns: 1fr; gap: 10px; }
+    .pd-cards li { padding: 14px 15px 13px; }
+  }
 </style>
 </head>
 <body id="top">
@@ -596,8 +616,35 @@
     <aside class="callout callout--action" aria-label="쉬운 비유로 먼저 보기">
       <span class="callout-label">쉬운 비유로 먼저 보기 · 전파사집 둘째 아들 과외 전단지</span>
       <p>옛날 동네에서 과외 알바를 구할 때는 전봇대와 담벼락에 전단지를 붙였다. 지나가던 중국집 배달부도 보고, 미장원 아줌마도 보고 기억해 둔다. 나중에 &ldquo;이 동네 누가 과외를 잘해?&rdquo; 하고 물으면, 그 아줌마가 &ldquo;건너 사거리 전파사집 둘째 아들이 S대 다니는 실력파 대학생인데, 과외 학생 구한다고 전단지를 붙여 놨더라&rdquo; 하고 답한다.</p>
-      <p>AI 시대의 홈페이지도 같다. 전단지(홈페이지 본문)를 붙이되, <strong>대문 출입 안내 푯말(robots.txt)</strong>을 열어 두고, <strong>이력서 목록(sitemap.xml)</strong>을 직업소개소(검색 콘솔)에 내고, <strong>바깥 채널에 같은 이름·같은 숫자</strong>를 남겨야 동네 사람(AI)이 기억하고 추천한다. 옛날 <strong>#해시태그</strong> 대신, 질문에 그대로 답하는 숫자·표·문장이 진짜 떡밥이다. 자세한 이야기는 이어지는 ‘여는 장면’부터 차례로 풀어 본다.</p>
+      <p>이 전단지 이야기, 이번에는 골목골목을 뒤지며 맛집을 찾아 나서는 <strong>‘맛집 취재 PD’</strong>에게 바통을 넘겨 본다.</p>
     </aside>
+
+    <section class="pd-box" aria-labelledby="pd-title">
+      <h2 class="pd-label" id="pd-title">ANALOGY · 쉬운 비유 — 맛집 취재 PD가 우리 가게를 찾아오는 법</h2>
+      <div class="pd-story">
+        <p>예를 들어 인터넷 세상 구석구석을 돌아다니는 검색봇은 ‘맛집 취재 PD’라고 생각해 보자. 이 PD가 취재를 해서 방송에 나가면 홍보가 되니 대박이다.</p>
+        <p>그러면 어떻게 동네 맛집인 우리 가게를 찾을 수 있을까? 먼저 이 PD는 방송국을 나서서 골목골목을 뒤지며 맛집을 찾아 나선다. 하지만 우리 가게가 저절로 눈에 띌 리가 없다. 그러다 내가 도로 전봇대에 붙여 놓은 메뉴 광고지를 PD가 딱 본 것이다. <strong>이게 광고다.</strong></p>
+        <p>그리고는 광고지를 들고 우리 가게를 찾아온 PD. 그런데 가게 문이 딱 잠겨 있다면? <strong>천재일우의 기회를 놓치면 안 된다.</strong> 그러니까 가게 홍보의 기본은 이렇다.</p>
+      </div>
+      <ol class="pd-cards">
+        <li>
+          <span class="pd-num" aria-hidden="true">1</span>
+          <h3>가게 문 열어 놓기</h3>
+          <p>내 홈페이지, 가게 정보, 상품이 어디 있는지 알리고, 찾아오면 들어올 수 있게 하는 게 기본이다. 당연히 문을 열어 둬야 들어온다. PD가 들어오며 입구 명함을 집어 드는데, 상호와 주소가 딱 적혀 있다. 이렇게 놓아두면 다음 손님들도 가져가서 다시 찾아올 수 있다.</p>
+        </li>
+        <li>
+          <span class="pd-num" aria-hidden="true">2</span>
+          <h3>우리 가게의 전문성 알리기</h3>
+          <p>김밥 전문인지, 30년 원조 동태탕이 전문인지 메뉴를 또렷하게 보여 줘야 들어온 손님이 기억한다. 모처럼 들어왔으니 확실히 잘하는 걸 다 알려 줘야 한다.</p>
+        </li>
+        <li>
+          <span class="pd-num" aria-hidden="true">3</span>
+          <h3>나가면서 듣는 주위 평판</h3>
+          <p>가게 메뉴와 정보를 다 적고 나가려는데, 옆에서 &ldquo;이 집 김밥이 최고야&rdquo;, &ldquo;동태탕도 좋지만 코다리찜은 예술이지&rdquo; 하는 주위 평판까지 들린다. PD는 수첩에 한 줄 더 적는다. &ldquo;여기 진짜 괜찮은 곳이네.&rdquo;</p>
+        </li>
+      </ol>
+      <p class="pd-close">이만하면 PD도 우리 가게를 추천하지 않겠는가.</p>
+    </section>
   </div>
 
   <div class="wrap layout">
