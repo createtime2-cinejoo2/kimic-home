@@ -215,7 +215,7 @@
   .data-table { width: 100%; min-width: 560px; border-collapse: collapse; text-align: left; }
   .data-table caption { caption-side: top; padding: 12px 0 10px; text-align: left; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.04em; color: var(--ink-mute); }
   .data-table th, .data-table td { padding: 10px 12px; border-bottom: 1px solid var(--line); font-size: 0.84rem; line-height: 1.62; vertical-align: top; }
-  .data-table thead th, .data-table.t-refs thead th { background: var(--purple-tint); color: var(--purple-deep); font-size: 0.96rem; font-weight: 700; letter-spacing: 0.02em; line-height: 1.45; text-align: center; vertical-align: middle; padding: 12px 14px; border-bottom: 1px solid var(--purple-soft); white-space: nowrap; }
+  .data-table thead th, .data-table.t-refs thead th { background: var(--purple-tint); color: var(--purple-deep); font-size: 0.96rem; font-weight: 800; letter-spacing: 0.02em; line-height: 1.45; text-align: center; vertical-align: middle; padding: 12px 14px; border-bottom: 1px solid var(--purple-soft); white-space: nowrap; }
   .data-table.t-signals { table-layout: fixed; }
   .data-table.t-signals col.c-ev { width: 18%; }
   .data-table.t-signals col.c-why { width: 19%; }
@@ -293,8 +293,8 @@
 
   /* ── checklists ── */
   .checklist { margin: 14px 0 8px; border-top: 1px solid var(--line-strong); }
-  .checklist li { display: grid; grid-template-columns: 26px minmax(0, 1fr); gap: 10px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 0.92rem; line-height: 1.75; color: var(--ink-soft); }
-  .checklist li::before { content: ""; width: 15px; height: 15px; margin-top: 0.34em; border: 1.5px solid var(--purple); }
+  .checklist li { position: relative; display: block; padding: 9px 0 9px 36px; border-bottom: 1px solid var(--line); font-size: 0.92rem; line-height: 1.75; color: var(--ink-soft); }
+  .checklist li::before { content: ""; position: absolute; left: 0; top: 14px; width: 15px; height: 15px; border: 1.5px solid var(--purple); }
   .checklist li strong { color: var(--ink); }
 
   /* ── budget tiers ── */
@@ -738,7 +738,7 @@
             <tbody>
               <tr><th scope="row">AI에게 회사 이름을 물으면 경쟁사만 나온다</th><td>출입증 검사 — 검색용 크롤러가 막혔거나 색인에 없다</td><td><div class="fx"><b><span class="fx-n">①</span>검색 로봇 출입문 열기</b> — 홈페이지 주소 뒤에 <code>/robots.txt</code>를 붙여 연 파일(검색 로봇에게 주는 출입 안내문)에서 오픈AI·앤스로픽·퍼플렉시티·구글·네이버의 검색 로봇(OAI-SearchBot·Claude-SearchBot·PerplexityBot·Googlebot·Yeti)을 막는 <code>Disallow: /</code>(전부 들어오지 말라는 뜻) 줄을 지웁니다. AI 학습용 로봇(GPTBot 등 — AI를 가르치는 데 쓰는 로봇)은 검색과 따로 정한다.</div><div class="fx"><b><span class="fx-n">②</span>사이트맵 등록</b> — 구글 서치 콘솔과 네이버 서치어드바이저에 <code>sitemap.xml</code>(우리 페이지 목록 지도)을 내고, 핵심 페이지 세 개 이상이 검색 색인(검색에 실린 상태)에 올랐는지 확인한다. <a href="#howto-index">아래 ‘검색색인에 남기는 4단계 따라 하기’ 참고</a></div></td><td>2-1 · 9장 1~2번</td></tr>
               <tr><th scope="row">이름은 나오는데 설명이 틀린다</th><td>필요한 서가 확인 — 숫자와 기한이 본문에 없고 첨부에만 있다</td><td><div class="fx"><b><span class="fx-n">①</span>첫 세 문장에 답부터</b> — 누가·무엇을·언제·얼마·어떻게 가운데 해당하는 것을 첫 두세 문장 안에 다 적는다. &lsquo;자세한 사항은 첨부 참조&rsquo;처럼 답을 뒤로 미루지 않는다.</div><div class="fx"><b><span class="fx-n">②</span>숫자에 이름표 붙이기</b> — &lsquo;대폭 확대&rsquo; 대신 &lsquo;1,200명(2026년 1,000명에서 20% 확대, 가온시 2026년 12월 기준)&rsquo;처럼 단위·기간·기준일·출처를 숫자 바로 옆에 답니다.</div></td><td>4장 · 5장</td></tr>
-              <tr><th scope="row">자료를 분명히 올렸는데 AI가 못 읽는다</th><td>제목 확인은 필수 — 핵심이 이미지나 HWP·PDF 안에만 있다</td><td><div class="fx"><b><span class="fx-n">①</span>첨부 속 표를 본문으로 꺼내기</b> — 붙임 PDF·HWP(한글 문서)나 이미지 속에만 있는 일정·금액·대상·제출서류 표를 페이지 본문에 글자와 웹 표(HTML 표)로 한 번 더 옮긴다. 표는 AI가 행과 열을 그대로 읽는다.</div><div class="fx"><b><span class="fx-n">②</span>파일 이름은 사람 말로, 주소는 그대로</b> — &lsquo;붙임1.hwp&rsquo; 대신 &lsquo;2027_청년월세_신청서식.hwp&rsquo;처럼 한 줄 설명이 담긴 이름을 붙이고, 고칠 때는 새 주소를 만들지 않고 기준일과 변경 이력을 남깁니다.</div></td><td>2-3 · 4장 5단계</td></tr>
+              <tr><th scope="row">자료를 분명히 올렸는데 AI가 못 읽는다</th><td>제목 확인은 필수 — 핵심이 이미지나 HWP·PDF 안에만 있다</td><td><div class="fx"><b><span class="fx-n">①</span>첨부 속 표를 본문으로 꺼내기</b> — 붙임 PDF·HWP(한글 문서)나 이미지 속에만 있는 일정·금액·대상·제출서류 표를 페이지 본문에 글자로 된 표로 한 번 더 옮긴다. 표는 AI가 행과 열을 그대로 읽는다.</div><div class="fx"><b><span class="fx-n">②</span>파일 이름은 사람 말로, 주소는 그대로</b> — &lsquo;붙임1.hwp&rsquo; 대신 &lsquo;2027_청년월세_신청서식.hwp&rsquo;처럼 한 줄 설명이 담긴 이름을 붙이고, 고칠 때는 새 주소를 만들지 않고 기준일과 변경 이력을 남깁니다.</div></td><td>2-3 · 4장 5단계</td></tr>
               <tr><th scope="row">채널마다 이름과 숫자가 다르다</th><td>자세한 내용은 책 뒷면을 보세요 — 출처·기준일·상호·금액이 곳곳에서 어긋난다</td><td><div class="fx"><b><span class="fx-n">①</span>정본 표기표 한 장 만들기</b> — 기관명·사업명·대상·장소·문의처·기간을 한 장에 확정해 둡니다. &lsquo;가온시&rsquo;로 통일하고 &lsquo;가온시청·가온·G시&rsquo;는 쓰지 않는다고 정하는 식이다.</div><div class="fx"><b><span class="fx-n">②</span>모든 채널을 같은 글자로</b> — 홈페이지·네이버 지도·블로그·인스타그램·배너·첨부 표지까지 상호·주소·전화·영업시간·가격을 이 표와 글자 하나까지 같게 맞춥니다.</div></td><td>2-4 · 4장 4단계</td></tr>
               <tr><th scope="row">돈은 썼는데 성과를 설명하지 못한다</th><td>측정 — 노출 한 칸만 세고 있다</td><td><div class="fx"><b><span class="fx-n">①</span>대표 질문 30개 정하기</b> — 고객·민원인이 실제로 물을 질문을 30개 적고 측정일을 정한다. &lsquo;추천·비교·단점·가격·대안&rsquo;처럼 성격이 다른 질문을 섞는다.</div><div class="fx"><b><span class="fx-n">②</span>매달 같은 날 같은 AI에 묻기</b> — ChatGPT·Gemini·Claude·Perplexity·네이버에 넣고 우리 이름이 나왔는지(언급), 설명이 맞는지(정확도), 추천했는지, 평가는 긍정인지 혼합인지를 표로 적어 지난달과 비교한다.</div></td><td>8장 · 9장 7번</td></tr>
             </tbody>
@@ -1149,12 +1149,12 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
 
         <figure class="ig-card">
           <picture>
-            <source media="(max-width: 640px)" srcset="assets/info-geo-five-steps-m.webp" type="image/webp">
-            <source media="(max-width: 640px)" srcset="assets/info-geo-five-steps-m.png">
-            <source srcset="assets/info-geo-five-steps-v39.webp" type="image/webp">
-            <img src="assets/info-geo-five-steps-v39.png" width="1200" height="1250" alt="인포그래픽: 공공기관 보도자료·정책 페이지 5단계 공식(첫 3줄에 답, 숫자에 기준일·출처, 시민 문장 Q&amp;A, 엔티티 통일과 공식 출처, 핵심표를 HTML 표로)과 흔한 공고문(BEFORE)을 AI가 읽는 변환본(AFTER)으로 다시 쓴 전·후 비교." loading="lazy" decoding="async">
+            <source media="(max-width: 640px)" srcset="assets/info-geo-five-steps-m.webp?v=20270101c" type="image/webp">
+            <source media="(max-width: 640px)" srcset="assets/info-geo-five-steps-m.png?v=20270101c">
+            <source srcset="assets/info-geo-five-steps-v39.webp?v=20270101c" type="image/webp">
+            <img src="assets/info-geo-five-steps-v39.png?v=20270101c" width="1200" height="1250" alt="인포그래픽: 공공기관 보도자료·정책 페이지 5단계 공식(첫 3줄에 답, 숫자에 기준일·출처, 시민 문장 Q&amp;A, 엔티티 통일과 공식 출처, 핵심표를 본문 표로)과 흔한 공고문(BEFORE)을 AI가 읽는 변환본(AFTER)으로 다시 쓴 전·후 비교." loading="lazy" decoding="async">
           </picture>
-          <figcaption><b>INFOGRAPHIC 02</b>공공기관 보도자료·정책 페이지를 AI가 읽고 인용하게 쓰는 5단계와 전·후 비교 (가상 사례 · 가온시). <a href="assets/info-geo-five-steps-v39.png" target="_blank" rel="noopener">원본 크기로 보기</a></figcaption>
+          <figcaption><b>INFOGRAPHIC 02</b>공공기관 보도자료·정책 페이지를 AI가 읽고 인용하게 쓰는 5단계와 전·후 비교 (가상 사례 · 가온시). <a href="assets/info-geo-five-steps-v39.png?v=20270101c" target="_blank" rel="noopener">원본 크기로 보기</a></figcaption>
         </figure>
 
         <div class="steps">
@@ -1244,8 +1244,8 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
           <div class="step" id="s4-5">
             <div class="step-num"><b>05</b>4-5 STEP</div>
             <div class="step-body">
-              <h3 class="step-title">첨부파일(HWP·PDF) 함정에서 탈출한다 — 핵심표를 HTML 표로 꺼낸다</h3>
-              <p>보도자료와 공고의 첨부에는 대개 사업 내용, 지원 규모와 금액, 일정, 제출서류, 문의처를 담은 표가 들어 있다. 이 다섯 가지 항목을 본문의 웹 표(HTML 표)로 꺼낸다. 첨부 파일은 원문 보관용으로 남긴다.</p>
+              <h3 class="step-title">첨부파일(HWP·PDF) 함정에서 탈출한다 — 핵심표를 본문 표로 꺼낸다</h3>
+              <p>보도자료와 공고의 첨부에는 대개 사업 내용, 지원 규모와 금액, 일정, 제출서류, 문의처를 담은 표가 들어 있다. 이 다섯 가지 항목을 본문에 직접 만든 표로 꺼낸다. 첨부 파일은 원문 보관용으로 남긴다.</p>
               <p><strong>문장틀</strong> — &ldquo;2027년 청년 월세 한시지원사업 한눈에 보기: 대상 ___ / 인원 ___ / 지원 금액 ___ / 신청 기간 ___ / 문의 ___&rdquo;</p>
               <ul class="dot-list">
                 <li><strong>형식 목록을 확인한다.</strong> 구글의 색인 가능 형식 공식 목록에는 PDF와 한글 문서(.hwp)가 있고 .hwpx는 없다. (Google, 2026-02-03 수정) 목록에 있다고 해서 서식·표가 그대로 정리돼 읽힌다는 뜻은 아니다. 표를 꺼내는 일은 형식이 아니라 내용의 문제다.</li>
@@ -1346,7 +1346,7 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
           <ol>
             <li>첫 세 문장에 누구·무엇·언제·얼마·어떻게를 넣는다.</li>
             <li>숫자에는 단위·기간·기준일·산출 근거를 붙인다.</li>
-            <li>시민이 AI에 치는 말로 질문을 쓰고, 핵심 표는 첨부에서 꺼내 HTML 표로 둔다. 기관명·사업명 표기는 끝까지 하나로 통일한다.</li>
+            <li>시민이 AI에 치는 말로 질문을 쓰고, 핵심 표는 첨부에서 꺼내 본문 표로 둔다. 기관명·사업명 표기는 끝까지 하나로 통일한다.</li>
           </ol>
         </div>
       </section>
@@ -1358,23 +1358,23 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
 
         <figure class="ig-card">
           <picture>
-            <source media="(max-width: 640px)" srcset="assets/info-geo-sentence-rules-m.webp" type="image/webp">
-            <source media="(max-width: 640px)" srcset="assets/info-geo-sentence-rules-m.png">
-            <source srcset="assets/info-geo-sentence-rules-v39.webp" type="image/webp">
-            <img src="assets/info-geo-sentence-rules-v39.png" width="1200" height="1315" alt="인포그래픽: AI 검색에 인용되는 문장 규칙 7가지 체크카드 — 큰 소제목(H2) 질문, 첫 문장 결론, 숫자 옆 기준일·출처, HTML 표, 40~60자 정의문, 갱신일 표시, 답을 한 페이지에. 규칙마다 나쁜 예와 좋은 예." loading="lazy" decoding="async">
+            <source media="(max-width: 640px)" srcset="assets/info-geo-sentence-rules-m.webp?v=20270101c" type="image/webp">
+            <source media="(max-width: 640px)" srcset="assets/info-geo-sentence-rules-m.png?v=20270101c">
+            <source srcset="assets/info-geo-sentence-rules-v39.webp?v=20270101c" type="image/webp">
+            <img src="assets/info-geo-sentence-rules-v39.png?v=20270101c" width="1200" height="1290" alt="인포그래픽: AI 검색에 인용되는 문장 규칙 7가지 체크카드 — 중간 소제목 질문, 첫 문장 결론, 숫자 옆 기준일·출처, 사진 대신 직접 만든 본문 표, 40~60자 정의문, 갱신일 표시, 답을 한 페이지에. 규칙마다 나쁜 예와 좋은 예." loading="lazy" decoding="async">
           </picture>
-          <figcaption><b>INFOGRAPHIC 03</b>AI 검색에 인용되는 문장 규칙 7가지 체크카드 — 규칙마다 나쁜 예와 좋은 예를 1:1로. <a href="assets/info-geo-sentence-rules-v39.png" target="_blank" rel="noopener">원본 크기로 보기</a></figcaption>
+          <figcaption><b>INFOGRAPHIC 03</b>AI 검색에 인용되는 문장 규칙 7가지 체크카드 — 규칙마다 나쁜 예와 좋은 예를 1:1로. <a href="assets/info-geo-sentence-rules-v39.png?v=20270101c" target="_blank" rel="noopener">원본 크기로 보기</a></figcaption>
         </figure>
 
         <div class="rule" id="r1">
-          <h3 class="rule-h"><span class="r-n">규칙 01</span>큰 소제목(H2)을 질문으로 쓴다</h3>
+          <h3 class="rule-h"><span class="r-n">규칙 01</span>중간 소제목을 질문으로 쓴다</h3>
           <div class="rule-ex">
             <div class="ex ex--bad"><b>BAD · 나쁜 예</b><code>2027년 청년 월세 한시지원사업 시행 공고</code></div>
             <div class="ex ex--good"><b>GOOD · 좋은 예</b><code>월세 지원, 나는 얼마 받고 언제 신청하나 — 가온시 청년 1,200명 모집</code></div>
           </div>
           <div class="rule-meta">
             <p><strong>왜</strong> — AI에 들어오는 말은 검색어가 아니라 질문이다. 구글은 한 질문을 여러 하위 질문으로 쪼개 검색하고(질문 쪼개기), 오픈서베이 조사에서도 검색창에 단어 대신 문장으로 길게 묻는 사람이 28.0%였다. (2026-07-02 조사) 사람들이 실제로 치는 문장을 제목에 두면 그 하위 검색과 맞물린다.</p>
-            <p><strong>한 수</strong> — 페이지의 큰 소제목(H2) 세 개는 상담 창구에서 가장 많이 들은 질문 세 개를 그대로 옮겨 적는다.</p>
+            <p><strong>한 수</strong> — 페이지의 중간 소제목 세 개는 상담 창구에서 가장 많이 들은 질문 세 개를 그대로 옮겨 적는다.</p>
           </div>
           <div class="tpl-row"><button class="copy-btn" type="button" data-copy="tpl-r1">복사</button><code class="rule-tpl" id="tpl-r1">(제목) {{대상}}은 {{혜택}}를 언제·얼마나 받을 수 있나
 (부제) {{기관}}, {{사업명}} {{시작일}}~{{마감일}} 접수</code></div>
@@ -1408,7 +1408,7 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
         </div>
 
         <div class="rule" id="r4">
-          <h3 class="rule-h"><span class="r-n">규칙 04</span>표는 HTML 표로 쓴다</h3>
+          <h3 class="rule-h"><span class="r-n">규칙 04</span>표는 사진으로 올리지 말고 직접 표로 만든다</h3>
           <div class="rule-ex">
             <div class="ex ex--bad"><b>BAD · 나쁜 예</b>일정·금액을 포스터 이미지로 만들어 붙이고, 본문에는 &ldquo;자세한 일정은 붙임2 참조&rdquo;라고 적는다.</div>
             <div class="ex ex--good"><b>GOOD · 좋은 예</b>본문에 진짜 표를 둔다(아래 &lsquo;한눈에 보기&rsquo;처럼). 이미지가 아니라 행과 열이 있는 표. 홈페이지 관리 화면에서 &lsquo;표&rsquo; 버튼(격자 아이콘)을 눌러 행과 열을 만든다.</div>
@@ -1431,7 +1431,7 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
             <p><strong>한 수</strong> — 첨부 파일에서 표를 꺼내 붙인 뒤, 캡션에 기준일과 출처를 적는다.</p>
           </div>
           <div class="code-card">
-            <div class="code-head"><span>HTML · 표 복사용 틀</span><button class="copy-btn" type="button" data-copy="tpl-table">복사</button></div>
+            <div class="code-head"><span>웹 담당자용 · 표 복사 코드(HTML)</span><button class="copy-btn" type="button" data-copy="tpl-table">복사</button></div>
 <pre><code id="tpl-table">&lt;table&gt;
   &lt;caption&gt;표 1. {{사업명}} 한눈에 보기 (기준일 {{YYYY-MM-DD}})&lt;/caption&gt;
   &lt;thead&gt;&lt;tr&gt;&lt;th scope="col"&gt;항목&lt;/th&gt;&lt;th scope="col"&gt;내용&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;
@@ -1499,7 +1499,7 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
               <tr><th scope="row">1 제목 질문</th><td>사업명만 있는 제목</td><td>시민 질문이 제목에</td><td>홍보 담당</td></tr>
               <tr><th scope="row">2 첫 문장 결론</th><td>&ldquo;…시행하오니&rdquo;</td><td>누가·무엇·언제·얼마</td><td>홍보 담당</td></tr>
               <tr><th scope="row">3 숫자+기준</th><td>&ldquo;대폭&rdquo;</td><td>&ldquo;20%, 2026년 12월 기준&rdquo;</td><td>사업 담당</td></tr>
-              <tr><th scope="row">4 HTML 표</th><td>포스터 이미지, &ldquo;붙임 참조&rdquo;</td><td>본문 표</td><td>웹 운영</td></tr>
+              <tr><th scope="row">4 직접 만든 표</th><td>포스터 이미지, &ldquo;붙임 참조&rdquo;</td><td>본문 표</td><td>웹 운영</td></tr>
               <tr><th scope="row">5 40~60자 정의</th><td>&ldquo;…추진되는 바&rdquo;</td><td>&ldquo;…주는 사업이다&rdquo;</td><td>편집 담당</td></tr>
               <tr><th scope="row">6 갱신일</th><td>날짜 없음</td><td>기준일·수정일·이력</td><td>웹 운영</td></tr>
               <tr><th scope="row">7 한 페이지</th><td>채널마다 다른 날짜</td><td>허브 1개 + 링크</td><td>홍보 담당</td></tr>
@@ -1509,9 +1509,9 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
               <div class="summary">
           <span class="summary-label">SUMMARY · 이 장의 핵심 · 문장 규칙 7</span>
           <ol>
-            <li>큰 소제목(H2)은 질문으로, 첫 문단 첫 문장은 결론으로 쓴다.</li>
+            <li>중간 소제목은 질문으로, 첫 문단 첫 문장은 결론으로 쓴다.</li>
             <li>&ldquo;대폭&rdquo;·&ldquo;많이&rdquo;·&ldquo;조속히&rdquo;를 숫자와 기준일로 바꾼다.</li>
-            <li>표는 HTML 표로, 같은 질문의 답은 한 페이지에 모으고 갱신일을 적는다.</li>
+            <li>표는 사진이 아니라 직접 만든 본문 표로, 같은 질문의 답은 한 페이지에 모으고 갱신일을 적는다.</li>
           </ol>
         </div>
       </section>
@@ -1532,12 +1532,12 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
 [규칙]
 1. 제목: 40자 안팎. 대상·기간·핵심 숫자가 들어가게. 제목에 질문형 부제를 한 줄 더 단다.
 2. 첫 문단: 딱 3문장. 1문장째는 누구에게·무엇을·언제·얼마. 2문장째는 신청 방법과 기간. 3문장째는 결과 발표와 문의처.
-3. 한눈에 보기: HTML &lt;table&gt; 하나. 행은 대상 / 인원·규모 / 지원 금액 / 신청 기간 / 신청 방법 / 결과 발표 / 문의처.
+3. 한눈에 보기: 표 하나(행과 열이 있는 진짜 표). 행은 대상 / 인원·규모 / 지원 금액 / 신청 기간 / 신청 방법 / 결과 발표 / 문의처.
 4. 자주 묻는 질문 5개: 질문은 시민이 AI에 실제로 칠 법한 말 그대로. 답은 2~3문장, 첫 문장이 답이다.
 5. 정본 표기: 기관명, 사업명(약칭), 대상, 문의처, 기준일을 한 줄씩.
 6. 모든 숫자 뒤에 (기준일, 출처)를 붙인다. 원문에 없는 통계는 쓰지 않는다.
 7. 맨 끝에 '원문에 없어 확인이 필요한 항목'을 따로 목록으로 적는다.
-8. 출력은 HTML로 하되 h2, h3, p, table, dl만 쓴다. 값을 꾸며내지 않는다.
+8. 출력은 깔끔한 제목·문단·표 형식으로 정리한다. 값을 꾸며내지 않는다.
 9. 문체는 '~한다/~이다'. 느낌표를 쓰지 않는다.
 10. 맨 끝에 내가 채워 넣을 공식 출처 링크 자리 세 개를 표시한다: 사업 안내 페이지(영구 주소), 조례·고시 원문, 신청 시스템.
 
@@ -1549,11 +1549,12 @@ Sitemap: https://내도메인/sitemap.xml</code></pre>
 [원문]
 {{여기에 공고문 또는 보도자료 원문을 그대로 붙여넣기}}</code></pre>
         </div>
+        <p class="table-note" style="margin-top:12px">※ 웹 담당자에게 넘길 때만 이 프롬프트 끝에 “출력은 HTML로 하되 h2, h3, p, table, dl 태그만 쓴다”를 한 줄 덧붙인다.</p>
         <ol class="num-list">
           <li>원문을 <code>[원문]</code> 아래에 붙인다.</li>
           <li><code>[기관 정보]</code>의 빈칸을 채운다.</li>
           <li>결과에서 <code>[확인 필요]</code>라고 찍힌 곳을 원문과 대조해 채운다.</li>
-          <li>HTML 표를 홈페이지 관리 화면(워드프레스·아임웹 같은 CMS)의 본문 편집창에 붙이고, HWP·PDF는 원문 첨부로 남긴다. 관리 화면에 &lsquo;표&rsquo; 버튼(격자 아이콘)이 있으면 그 버튼으로 행과 열을 만들고, 없으면 HTML 편집 모드에 붙여 넣는다.</li>
+          <li>표를 홈페이지 관리 화면(워드프레스·아임웹 같은 CMS)의 본문 편집창에 직접 만들고, HWP·PDF는 원문 첨부로 남긴다. 관리 화면에 &lsquo;표&rsquo; 버튼(격자 아이콘)이 있으면 그 버튼으로 행과 열을 만들고, 없으면 5장 규칙 04의 표 코드를 웹 담당자에게 그대로 전달한다.</li>
           <li>4장의 &lsquo;배포 전 10분 점검&rsquo; 여섯 줄을 확인한다.</li>
         </ol>
         <p>AI가 만든 문장의 숫자는 반드시 원문과 대조한다. 틀린 숫자가 AI 요약으로 한 번 더 퍼지면 바로잡기 어렵다.</p>
@@ -1866,7 +1867,7 @@ Base URL: https://kimic.kr/
             <tbody>
               <tr><th scope="row">AI</th><td>찾아 읽고 답하기(RAG)와 질문 쪼개기가 일상 기능이 됐고, 답변 엔진의 속은 아직 공개되지 않았다(블랙박스). 같은 실험을 다시 한 연구(C-SEO Bench)는 &ldquo;검색 상위 노출이 여전히 지배한다&rdquo;는 사실을 확인했다</td><td>새 도구를 사기 전에 색인·크롤러·본문 텍스트 세 가지를 먼저 점검한다</td></tr>
               <tr><th scope="row">미디어</th><td>클릭의 경제에서 인용의 경제로. 기사·보도자료의 1차 출처 가치가 오른다. 정부 기관이 AI 요약 인용의 6%를 차지한다</td><td>기사 첫 문단에 핵심 답을, 표에 기준일과 표본을 적는다. 1차 자료 링크를 잃지 않는다</td></tr>
-              <tr><th scope="row">문화</th><td>공공·문화 안내의 첫 창구가 AI 요약이 된다. 기한·자격·금액이 틀리면 피해가 국민에게 간다. 공공기관의 HTML화는 접근성 정책과 같은 방향이다</td><td>공고문을 첨부 파일에서 HTML 표로 옮기는 일을 예산 항목으로 세운다</td></tr>
+              <tr><th scope="row">문화</th><td>공공·문화 안내의 첫 창구가 AI 요약이 된다. 기한·자격·금액이 틀리면 피해가 국민에게 간다. 공공기관이 공고문을 본문 글자로 올리는 일은 접근성 정책과 같은 방향이다</td><td>공고문을 첨부 파일에서 본문 표로 옮기는 일을 예산 항목으로 세운다</td></tr>
               <tr><th scope="row">홍보</th><td>&ldquo;노출&rdquo; 한 칸으로는 성과를 설명하지 못한다. 언급·평가·추천·정확도를 함께 보되, 수치보다 반복 측정의 일관성이 중요하다</td><td>대행사 선정 기준에 &ldquo;질문 30개, 월간 반복, 모델 4종 표기&rdquo;를 넣는다</td></tr>
             </tbody>
           </table>

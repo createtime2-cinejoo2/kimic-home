@@ -474,9 +474,9 @@ button {
   align-items: center;
   gap: 8px 12px;
   margin-bottom: clamp(18px, 2.2vw, 26px);
-  font-size: 0.76rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
+  font-size: 0.92rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
   color: var(--ink-soft);
 }
 
@@ -496,8 +496,9 @@ button {
 .eyebrow-dots i:nth-child(3) { background: var(--green); }
 
 .eyebrow-en {
-  font-size: 0.66rem;
-  letter-spacing: 0.14em;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
   color: var(--ink-mute);
 }
 
@@ -969,9 +970,9 @@ button {
 .block-label {
   display: flex;
   align-items: center;
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.2em;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   color: var(--ink-mute);
   margin-bottom: 14px;
 }
@@ -1009,10 +1010,12 @@ button {
 }
 
 .sched th {
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.12em;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
   color: var(--ink-mute);
+  text-align: center;
+  vertical-align: middle;
 }
 
 .sched td:first-child {
@@ -1378,9 +1381,9 @@ button {
   align-items: baseline;
   gap: 10px;
   margin-bottom: 10px;
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.18em;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
   color: var(--track-deep);
 }
 
@@ -1573,9 +1576,11 @@ button {
 .data-table thead th {
   background: var(--track-tint);
   color: var(--track-deep);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  text-align: center;
+  vertical-align: middle;
   border-bottom: 1px solid var(--track-soft);
   white-space: nowrap;
 }
@@ -1672,10 +1677,10 @@ button {
 }
 
 .checklist li {
-  display: grid;
-  grid-template-columns: 26px minmax(0, 1fr);
-  gap: 10px;
-  padding: 10px 0;
+  position: relative;
+  display: block;
+  padding: 10px 0 10px 36px;
+  min-width: 0;
   border-bottom: 1px solid var(--line);
   font-size: 0.9rem;
   line-height: 1.72;
@@ -1684,9 +1689,11 @@ button {
 
 .checklist li::before {
   content: "";
+  position: absolute;
+  left: 0;
+  top: 15px;
   width: 14px;
   height: 14px;
-  margin-top: 5px;
   border: 1.5px solid var(--track);
   background: transparent;
 }
