@@ -935,10 +935,8 @@ button {
   letter-spacing: -0.028em;
   color: var(--ink);
   text-wrap: balance;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  /* 카드 제목은 본문 h1과 같은 전체 제목을 줄임표 없이 그대로 보여 줍니다 (v39.14) */
+  overflow-wrap: anywhere;
 }
 
 .card-title a {
@@ -994,7 +992,7 @@ button {
   transform: translateX(4px);
 }
 
-/* 4번째 카드 — 매일 아침 브리핑 예고 (허위 기사 대신 타이포그래픽 예고면) */
+/* 4번째 카드 — 정기 브리핑 예고 (허위 기사 대신 타이포그래픽 예고면) */
 
 .card-media--soon {
   display: flex;
