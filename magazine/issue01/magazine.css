@@ -1024,6 +1024,11 @@ button {
   font-variant-numeric: tabular-nums;
 }
 
+.sched td:last-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
 .sched-dot {
   display: inline-block;
   width: 8px;
@@ -2375,3 +2380,6 @@ button {
     display: block;
   }
 }
+
+/* 외톨이 줄바꿈 완화 */
+p, li, td, th, dd, dt, figcaption, blockquote { text-wrap: pretty; }

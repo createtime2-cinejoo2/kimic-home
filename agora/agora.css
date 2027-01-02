@@ -365,3 +365,6 @@ button { font-family: inherit; }
   .story-inner .btn { flex: 1 1 100%; }
   .contact-band .btn { flex: 1 1 100%; }
 }
+
+/* 외톨이 줄바꿈 완화 */
+p, li, td, th, dd, dt, figcaption, blockquote { text-wrap: pretty; }

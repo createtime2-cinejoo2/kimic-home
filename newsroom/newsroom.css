@@ -2181,3 +2181,6 @@ html.sub-modal-open body {
     transition-duration: 0.01ms;
   }
 }
+
+/* 외톨이 줄바꿈 완화 */
+p, li, td, th, dd, dt, figcaption, blockquote { text-wrap: pretty; }
