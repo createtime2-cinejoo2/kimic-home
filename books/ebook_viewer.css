@@ -139,21 +139,47 @@ html.ebk-lock body {
   align-items: center;
   justify-content: center;
   padding: 6px clamp(46px, 5.4vw, 84px) 4px;
+  container-type: size;
 }
+
+/* 신국판(152×225mm) 비율
+   - 한 쪽 = 152 : 225 (≈ 0.6755)
+   - 양면 펼침면 = 304 : 225 (≈ 1.351)
+   무대(.ebk-stage)의 가로·세로 안에 책 전체가 꼭 맞도록 높이를 먼저 정하고
+   너비는 비율로 따라가게 한다. */
 .ebk-book {
   position: relative;
   display: flex;
   align-items: stretch;
   justify-content: center;
-  width: 100%;
-  max-width: 1180px;
-  height: min(78vh, 860px);
+  max-width: 100%;
+  max-height: 100%;
+}
+.ebk-book[data-layout="spread"] {
+  /* 컨테이너 단위 미지원 브라우저용 근사값 */
+  --ebk-bh: min(78vh, 860px, calc((100vw - 180px) * 225 / 304));
+  --ebk-pw: calc(var(--ebk-bh) * 152 / 225);
+  width: calc(var(--ebk-bh) * 304 / 225);
+  height: var(--ebk-bh);
 }
 .ebk-book[data-layout="single"] {
-  max-width: 520px;
+  --ebk-bh: min(78vh, calc(520px * 225 / 152), calc((100vw - 32px) * 225 / 152));
+  --ebk-pw: 100%;
+  width: min(calc(100vw - 32px), 520px, calc(78vh * 152 / 225));
+  height: var(--ebk-bh);
+}
+@supports (height: 100cqh) {
+  .ebk-book[data-layout="spread"] {
+    --ebk-bh: min(100cqh, 860px, calc(100cqw * 225 / 304));
+  }
+  .ebk-book[data-layout="single"] {
+    --ebk-bh: min(100cqh, calc(520px * 225 / 152), calc(100cqw * 225 / 152));
+    width: min(100cqw, 520px, calc(100cqh * 152 / 225));
+  }
 }
 
 .ebk-view {
+  position: relative;
   display: none;
   width: 100%;
   height: 100%;
@@ -176,9 +202,8 @@ html.ebk-lock body {
 
 .ebk-page {
   position: relative;
-  flex: 1 1 0;
-  min-width: 0;
-  max-width: 560px;
+  flex: 0 0 auto;
+  width: var(--ebk-pw);
   height: 100%;
   overflow: hidden;
   background: var(--ebk-paper);
@@ -195,8 +220,14 @@ html.ebk-lock body {
   box-shadow: 0 34px 70px -30px rgba(0, 0, 0, 0.72), inset 14px 0 22px -18px rgba(0, 0, 0, 0.35);
 }
 .ebk-spine {
-  flex: none;
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
   width: 16px;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 2;
   background:
     linear-gradient(90deg,
       rgba(0, 0, 0, 0.30) 0%,
@@ -207,9 +238,6 @@ html.ebk-lock body {
 }
 .ebk-book[data-layout="single"] .ebk-spine { display: none; }
 .ebk-book[data-layout="single"] .ebk-page {
-  flex: 0 0 auto;
-  width: 100%;
-  max-width: 520px;
   border-radius: 3px;
 }
 
@@ -274,9 +302,10 @@ html.ebk-lock body {
 }
 .ebk-cover-art img {
   display: block;
-  height: 100%;
+  height: auto;
   width: auto;
-  max-width: min(78vw, 100%);
+  max-width: 100%;
+  max-height: 100%;
   object-fit: contain;
   border-radius: 2px;
   box-shadow:
@@ -461,13 +490,16 @@ html.ebk-lock body {
   letter-spacing: 0.2em;
   color: rgba(28, 22, 32, 0.36);
 }
+/* 장식 큰따옴표: 인용문 첫 줄에 붙여 쓴다(별도 문단으로 떨어지지 않게) */
 .ebp-qmark {
-  margin: 0.7em 0 0.1em;
+  margin: 0 0.1em 0 0;
   font-family: Georgia, 'Times New Roman', serif;
-  font-size: 2.1rem;
-  line-height: 1;
+  font-size: 2.2em;
+  font-weight: 400;
+  line-height: 0;
+  vertical-align: -0.1em;
   color: var(--ebk-accent);
-  opacity: 0.7;
+  opacity: 0.72;
 }
 .ebp-cont {
   margin: 0 0 12px;
@@ -760,8 +792,7 @@ html.ebk-lock body {
   .ebk-lf-full { display: none; }
   .ebk-lf-short { display: inline; }
   .ebk-keyhint { display: none; }
-  .ebk-stage { padding: 4px 12px; align-items: stretch; }
-  .ebk-book { height: min(74vh, 760px); }
+  .ebk-stage { padding: 4px 12px; }
   .ebk-nav {
     width: 38px;
     height: 38px;
